@@ -1,70 +1,67 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml" x-tvg-url="https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
 
-#EXTINF:-1 tvg-chno="1" tvg-id="TVNovoTempo.br" tvg-name="TV Novo Tempo" group-title="Religiosos",TV Novo Tempo
+#EXTINF:-1 tvg-id="TVNovoTempo.br" tvg-name="TV Novo Tempo" group-title="Parabólica",TV Novo Tempo
 http://186.219.52.187:80/novo_tempo/index.m3u8
-
-#EXTINF:-1 tvg-chno="2" tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Públicos",TV Cultura
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Parabólica",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-id="TVCamara.br" tvg-name="TV Câmara" group-title="Públicos",TV Câmara
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" group-title="Parabólica",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-chno="8" tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Públicos",TV Senado
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Parabólica",TV Senado
 http://186.219.52.187:80/tv_senado/index.m3u8
 
 # TESTE BACKUP
-#EXTINF:-1 tvg-chno="9" tvg-id="RedeTV.br" tvg-name="RedeTV!" group-title="Variedades",RedeTV!
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!" group-title="Parabólica",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
 
-#EXTINF:-1 tvg-chno="10" tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Públicos",Canal Gov
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Parabólica",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-chno="11" tvg-id="TVGazeta.br" tvg-name="TV Gazeta" group-title="Variedades",TV Gazeta (SP)
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" group-title="Parabólica",TV Gazeta (SP)
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
-#EXTINF:-1 tvg-chno="13" tvg-id="TVArapuan.br" tvg-name="Band TV Arapuan" group-title="Regionais",Band TV Arapuan (PB)
+#EXTINF:-1 tvg-id="TVArapuan.br" tvg-name="Band TV Arapuan" group-title="Parabólica",Band TV Arapuan (PB)
 https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 
 # TESTE BACKUP
-#EXTINF:-1 tvg-chno="25" tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" group-title="Religiosos",TV Pai Eterno
+#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" group-title="Parabólica",TV Pai Eterno
 http://186.219.52.187:80/pai_eterno/index.m3u8
 
-#EXTINF:-1 tvg-chno="27" tvg-id="CNT.br" tvg-name="CNT" group-title="Variedades",CNT
+#EXTINF:-1 tvg-id="CNT.br" tvg-name="CNT" group-title="Parabólica",CNT
 http://186.219.52.187:80/cnt/index.m3u8
 
 # TESTE BACKUP
-#EXTINF:-1 tvg-chno="34" tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religiosos",Rede Vida
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Parabólica",Rede Vida
 http://186.219.52.187:80/rede_vida/index.m3u8
 
-#EXTINF:-1 tvg-chno="42" tvg-id="RecordNews.br" tvg-name="Record News" group-title="Notícias",Record News
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="Parabólica",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-chno="44" tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Públicos",TV Brasil
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Parabólica",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 
 # TESTE BACKUP
-#EXTINF:-1 tvg-chno="50" tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="Variedades",Rede Brasil
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="Parabólica",Rede Brasil
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="53" tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religiosos",Rede Gospel
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Parabólica",Rede Gospel
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-chno="58" tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21" group-title="Religiosos",Rede Século 21
+#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21" group-title="Parabólica",Rede Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/master.m3u8
-#EXTINF:-1 tvg-chno="130" tvg-id="ISTV.br" tvg-name="ISTV" group-title="Variedades",ISTV
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV" group-title="Parabólica",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-chno="191" tvg-id="AgroCanal.br" tvg-name="Agro Canal" group-title="Agronegócio",Agro Canal
+#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="Agro Canal" group-title="Parabólica",Agro Canal
 http://186.219.52.187:80/agro_canal/index.m3u8
-#EXTINF:-1 tvg-chno="236" tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo" group-title="Públicos",TV Paraná Turismo
+#EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo" group-title="Parabólica",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
 
 # TESTE BACKUP
-#EXTINF:-1 tvg-chno="329" tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religiosos",TV Evangelizar
+#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Parabólica",TV Evangelizar
 http://186.219.52.187:80/tv_evangelizar/index.m3u8
 
-#EXTINF:-1 tvg-chno="346" tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Agronegócio",Canal Rural
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Parabólica",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
-#EXTINF:-1 tvg-chno="576" tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="Notícias",Jovem Pan News
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="Parabólica",Jovem Pan News
 http://186.219.52.187:80/jp_news/index.m3u8
-
-# --- EXTRAS FORA DO LINE-UP NACIONAL TVRO ---
-#EXTINF:-1 tvg-chno="600" tvg-id="CanalEducacao.br" tvg-name="Canal Educação" group-title="Educativos",Canal Educação
+#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" group-title="Parabólica",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-chno="601" tvg-id="TVALMG.br" tvg-name="TV ALMG" group-title="Públicos",TV ALMG (MG)
+#EXTINF:-1 tvg-id="TVALMG.br" tvg-name="TV ALMG" group-title="Parabólica",TV ALMG (MG)
 https://streaming.almg.gov.br/live/tvalmg.m3u8
-#EXTINF:-1 tvg-chno="602" tvg-id="TVBrasilCentral.br" tvg-name="TV Brasil Central" group-title="Públicos",TV Brasil Central (GO)
+#EXTINF:-1 tvg-id="TVBrasilCentral.br" tvg-name="TV Brasil Central" group-title="Parabólica",TV Brasil Central (GO)
 https://tbc.zoeweb.tv/tbc/tbc/chunklist.m3u8
