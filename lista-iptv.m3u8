@@ -84,6 +84,10 @@ https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network" group-title="Parabólica",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat" group-title="Parabólica",Rede Verdes Campos Sat
+https://player.rpmhost.com.br/proxy/8094
+#EXTINF:-1 radio="true" tvg-name="Rádio Justiça" group-title="Parabólica",Rádio Justiça
+https://server01.ouvir.radio.br:8036/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" group-title="Parabólica",Rádio Gospel FM
 https://stream3.svrdedicado.org/8070/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" group-title="Parabólica",Rádio Verdes Mares (Verdinha 92.5 FM)
@@ -98,6 +102,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeiran
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
 #EXTINF:-1 radio="true" tvg-name="Nativa FM" group-title="Parabólica",Nativa FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" group-title="Parabólica",Rádio Novo Tempo
+https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Maanaim" group-title="Parabólica",Rádio Maanaim
 https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio ISFM" group-title="Parabólica",Rádio ISFM
@@ -106,8 +112,22 @@ https://r16.ciclano.io/proxy/fundac16/stream
 https://player-ssl.painelstream.net:8174/live
 #EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" group-title="Parabólica",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Super BH" group-title="Parabólica",Rádio Super BH
+https://servidor32.brlogic.com:8200/live
 #EXTINF:-1 radio="true" tvg-name="Evangelizar FM" group-title="Parabólica",Evangelizar FM
 https://8239.brasilstream.com.br/stream?origem=radios.com.br
+#EXTINF:-1 radio="true" tvg-name="Rádio Jornal" group-title="Parabólica",Rádio Jornal (Recife)
+https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
+#EXTINF:-1 radio="true" tvg-name="CBN" group-title="Parabólica",CBN
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Senado" group-title="Parabólica",Rádio Senado
+https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" group-title="Parabólica",Rádio Itatiaia
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Câmara" group-title="Parabólica",Rádio Câmara
+http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" group-title="Parabólica",Rádio Canção Nova
+https://cloud1.cdnseguro.com:20038/stream
 #EXTINF:-1 radio="true" tvg-name="Saudade FM" group-title="Parabólica",Saudade FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" group-title="Parabólica",Rádio Aparecida FM
