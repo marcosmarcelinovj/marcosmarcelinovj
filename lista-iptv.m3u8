@@ -50,3 +50,25 @@ https://canaleducacao-stream.ebc.com.br/index.m3u8
 https://streaming.almg.gov.br/live/tvalmg.m3u8
 #EXTINF:-1 tvg-id="TVBrasilCentral.br" tvg-name="TV Brasil Central" group-title="Parabólica",TV Brasil Central (GO)
 https://tbc.zoeweb.tv/tbc/tbc/chunklist.m3u8
+#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família" group-title="Parabólica",Rede Família
+http://186.219.52.187/rede_familia/index.m3u8
+#EXTINF:-1 tvg-id="DumDum.br" tvg-name="DumDum" group-title="Parabólica",DumDum
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Nacional" group-title="Parabólica",SBT Nacional
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" group-title="Parabólica",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica" group-title="Parabólica",TV A Crítica
+https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova" group-title="Parabólica",TV Canção Nova
+http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Parabólica",RIT TV
+https://acesso.ecast.site:3648/live/ritlive.m3u8
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" group-title="Parabólica",Canal do Boi
+http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" group-title="Parabólica",TV Justiça
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" group-title="Parabólica",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" group-title="Parabólica",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
