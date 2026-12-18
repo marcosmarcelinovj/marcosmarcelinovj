@@ -44,14 +44,16 @@ http://170.83.16.50/CANCAO_NOVA/index.m3u8
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" group-title="Parabólica",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="Agro Canal" group-title="Parabólica",Agro Canal
-http://186.219.52.187:80/agro_canal/index.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo" group-title="Parabólica",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Parabólica",TV Evangelizar
 http://186.219.52.187:80/tv_evangelizar/index.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Parabólica",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
+#EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL" group-title="Parabólica",Canal UOL
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil" group-title="Parabólica",Times Brasil / CNBC
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="Parabólica",Jovem Pan News
 http://186.219.52.187:80/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports" group-title="Parabólica",X Sports
@@ -64,11 +66,53 @@ https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" group-title="Parabólica",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" group-title="Parabólica",Cultura Fast
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" group-title="Parabólica",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" group-title="Parabólica",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="TVALMG.br" tvg-name="TV ALMG" group-title="Parabólica",TV ALMG (MG)
-https://streaming.almg.gov.br/live/tvalmg.m3u8
-#EXTINF:-1 tvg-id="TVBrasilCentral.br" tvg-name="TV Brasil Central" group-title="Parabólica",TV Brasil Central (GO)
-https://tbc.zoeweb.tv/tbc/tbc/chunklist.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" group-title="Parabólica",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV" group-title="Parabólica",RBATV (PA)
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube" group-title="Parabólica",TV Clube (PE)
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV" group-title="Parabólica",SIC TV (RO)
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV" group-title="Parabólica",Fonte TV (GO)
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network" group-title="Parabólica",MyTime Movie Network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" group-title="Parabólica",Rádio Gospel FM
+https://stream3.svrdedicado.org/8070/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" group-title="Parabólica",Rádio Verdes Mares (Verdinha 92.5 FM)
+https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Meio Norte FM" group-title="Parabólica",Meio Norte FM
+http://webradio.amsolution.com.br:8300/live
+#EXTINF:-1 radio="true" tvg-name="BandNews FM" group-title="Parabólica",BandNews FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Bandeirantes FM" group-title="Parabólica",Rádio Bandeirantes FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="Band FM" group-title="Parabólica",Band FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
+#EXTINF:-1 radio="true" tvg-name="Nativa FM" group-title="Parabólica",Nativa FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Maanaim" group-title="Parabólica",Rádio Maanaim
+https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio ISFM" group-title="Parabólica",Rádio ISFM
+https://r16.ciclano.io/proxy/fundac16/stream
+#EXTINF:-1 radio="true" tvg-name="Melphis FM" group-title="Parabólica",Melphis FM
+https://player-ssl.painelstream.net:8174/live
+#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" group-title="Parabólica",NovaBrasil FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Evangelizar FM" group-title="Parabólica",Evangelizar FM
+https://8239.brasilstream.com.br/stream?origem=radios.com.br
+#EXTINF:-1 radio="true" tvg-name="Saudade FM" group-title="Parabólica",Saudade FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" group-title="Parabólica",Rádio Aparecida FM
+https://aparecida.jmvstream.com/stream
+#EXTINF:-1 radio="true" tvg-name="Rede Vida FM" group-title="Parabólica",Rede Vida FM
+https://r15.ciclano.io/proxy/diariofm/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova" group-title="Parabólica",Rádio Boa Nova
+https://servidor27-2.brlogic.com:8016/live
