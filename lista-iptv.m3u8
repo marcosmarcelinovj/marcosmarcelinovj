@@ -1,69 +1,77 @@
 #EXTM3U
-#EXTINF:-1,Rádio Novo Tempo Rio
-https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8
-#EXTINF:-1,Rádio Novo Tempo Teresópolis
-https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntTeresopolisRJ.smil/playlist.m3u8
-#EXTINF:-1,Rádio Novo Tempo Jacareí
-https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
-#EXTINF:-1,TV Novo Tempo
-https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
-#EXTINF:-1,TV Correio da Manhã
-https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
-#EXTINF:-1,TV Petrópolis
-https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1,Giro TV News
-https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
-#EXTINF:-1,Bem Mais TV
-https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
-#EXTINF:-1,TV Brasil
-https://tvbrasil-stream.ebc.com.br/EBC_HD.m3u8
-#EXTINF:-1,Canal Gov
-https://canalgov-stream.ebc.com.br/GOV.m3u8
-#EXTINF:-1,Canal Educação
-https://canaleducacao-stream.ebc.com.br/EDUCACAO.m3u8
-#EXTINF:-1,CaTVe (Cultura)
-https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
-#EXTINF:-1,Rede Brasil
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1,RBAtv (Band)
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1,TV Aratu (SBT)
-https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
-#EXTINF:-1,TV Vila Real (Record)
-https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
-#EXTINF:-1,Rede Família
-https://tv03.zas.media:1936/rftv/rftv/playlist.m3u8
-#EXTINF:-1,Record News
-https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
-#EXTINF:-1,SBT News
-https://sbtnews.maissbt.com/3.m3u8
-#EXTINF:-1,Jovem Pan News
-https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
-#EXTINF:-1,Amazon Sat
+#EXTINF:-1 tvg-name="TV Novo Tempo" tvg-country="BR" group-title="Religiosos",TV Novo Tempo
+https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/playlist.m3u8
+​#EXTINF:-1 tvg-name="TV Brasil" tvg-country="BR" group-title="Públicos e Legislativos",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-name="Canal Gov" tvg-country="BR" group-title="Públicos e Legislativos",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-name="TV Câmara" tvg-country="BR" group-title="Públicos e Legislativos",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-name="TV Senado" tvg-country="BR" group-title="Públicos e Legislativos",TV Senado
+http://186.219.52.187:80/tv_senado/index.m3u8
+#EXTINF:-1 tvg-name="TV Justiça" tvg-country="BR" group-title="Públicos e Legislativos",TV Justiça
+http://138.255.2.6:8084/TVJUSTICA/index.m3u8
+#EXTINF:-1 tvg-name="TV Cultura" tvg-country="BR" group-title="Públicos e Legislativos",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-name="TV ALMG" tvg-country="BR" group-title="Públicos e Legislativos",TV ALMG (MG)
+https://streaming.almg.gov.br/live/tvalmg.m3u8
+#EXTINF:-1 tvg-name="TVE Bahia" tvg-country="BR" group-title="Públicos e Legislativos",TVE Bahia
+http://stream2.ba.gov.br/hls-live/livepkgr/definst/irdeb/pgm-1.m3u8
+#EXTINF:-1 tvg-name="TV Brasil Central" tvg-country="BR" group-title="Públicos e Legislativos",TV Brasil Central (GO)
+https://tbc.zoeweb.tv/tbc/tbc/chunklist.m3u8
+​#EXTINF:-1 tvg-name="Record News" tvg-country="BR" group-title="Entretenimento e Notícias",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-name="CNN Brasil" tvg-country="BR" group-title="Entretenimento e Notícias",CNN Brasil
+https://video01.soultv.com.br/cnnbrasil/cnnbrasil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Jovem Pan News" tvg-country="BR" group-title="Entretenimento e Notícias",TV Jovem Pan News
+http://186.219.52.187:80/jp_news/index.m3u8
+#EXTINF:-1 tvg-name="RedeTV!" tvg-country="BR" group-title="Entretenimento e Notícias",RedeTV!
+http://138.255.2.6:8084/REDETV/index.m3u8
+#EXTINF:-1 tvg-name="TV Gazeta SP" tvg-country="BR" group-title="Entretenimento e Notícias",TV Gazeta (SP)
+https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Gazeta SP (Alternativo)" tvg-country="BR" group-title="Entretenimento e Notícias",TV Gazeta (SP) (Alternativo)
+http://168.197.104.22:80/GAZETA/index.m3u8
+#EXTINF:-1 tvg-name="Rede Brasil" tvg-country="BR" group-title="Entretenimento e Notícias",Rede Brasil
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+#EXTINF:-1 tvg-name="ISTV" tvg-country="BR" group-title="Entretenimento e Notícias",ISTV
+https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8
+#EXTINF:-1 tvg-name="Amazon Sat" tvg-country="BR" group-title="Entretenimento e Notícias",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1,Geekdot
-https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:-1,Receitas Fast
-https://amg00716-globo-amg00716c3-tcl-br-9498.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1,CazéTV
-https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1,Sony One Emoções
-https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1,Sony One Cinema
-https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1,Runtime
-https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
-#EXTINF:-1,Runtime Romance
-https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
-#EXTINF:-1,Runtime Crime
-https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
-#EXTINF:-1,Runtime Ação
-https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
-#EXTINF:-1,Runtime Comédia
-https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8
-#EXTINF:-1,Runtime Família
-https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
-#EXTINF:-1,Rádio MEC FM Rio
-https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
-#EXTINF:-1,JB FM
-https://27323.live.streamtheworld.com/JBFMAAC.aac
+#EXTINF:-1 tvg-name="CNT Rio" tvg-country="BR" group-title="Entretenimento e Notícias",CNT Rio
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-rio.m3u8
+#EXTINF:-1 tvg-name="CNT Curitiba" tvg-country="BR" group-title="Entretenimento e Notícias",CNT Curitiba
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-curitiba.m3u8
+#EXTINF:-1 tvg-name="Play TV+" tvg-country="BR" group-title="Entretenimento e Notícias",Play TV+
+https://playtv.mediastreaming.com.br/play/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Futura" tvg-country="BR" group-title="Entretenimento e Notícias",Futura
+http://168.197.104.22/FUTURA/index.m3u8
+​#EXTINF:-1 tvg-name="Canal do Boi" tvg-country="BR" group-title="Agronegócio",Canal do Boi
+https://aovivo.equipea.com.br:5443/WebRTCAppEE/streams/713829795440060188004130.m3u8
+#EXTINF:-1 tvg-name="Canal Rural" tvg-country="BR" group-title="Agronegócio",Canal Rural
+https://5f984b2feeeb4.streamlock.net/crur/smil:canalrural.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Rural (Alternativo)" tvg-country="BR" group-title="Agronegócio",Canal Rural (Alternativo)
+http://186.219.52.187:80/canal_rural/index.m3u8
+#EXTINF:-1 tvg-name="Canal do Criador" tvg-country="BR" group-title="Agronegócio",Canal do Criador
+https://5f984b2feeeb4.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Terra Viva" tvg-country="BR" group-title="Agronegócio",Terra Viva
+http://evpp.mm.uol.com.br:1935/band_live/terraviva/playlist.m3u8
+#EXTINF:-1 tvg-name="Agro Canal" tvg-country="BR" group-title="Agronegócio",Agro Canal
+http://186.219.52.187:80/agro_canal/index.m3u8
+​#EXTINF:-1 tvg-name="Rede Vida" tvg-country="BR" group-title="Religiosos",Rede Vida
+https://cvd1.cds.ebtcvd.net/live-redevida/smil:redevida.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Vida (Alternativo)" tvg-country="BR" group-title="Religiosos",Rede Vida (Alternativo)
+http://186.219.52.187:80/rede_vida/index.m3u8
+#EXTINF:-1 tvg-name="Rede Século 21" tvg-country="BR" group-title="Religiosos",Rede Século 21
+https://cdn.jmvstream.com/w/LVW-10024/ngrp:LVW10024_H3QLdAY6kx_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Século 21 (Alternativo)" tvg-country="BR" group-title="Religiosos",Rede Século 21 (Alternativo)
+http://186.219.52.187:80/seculo21/index.m3u8
+#EXTINF:-1 tvg-name="TV Evangelizar" tvg-country="BR" group-title="Religiosos",TV Evangelizar
+https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Evangelizar (Alternativo)" tvg-country="BR" group-title="Religiosos",TV Evangelizar (Alternativo)
+https://cdn-tiva-tvevangelizar-brasilstream-com-br.smartbit.co/hls/tvevangelizar/index.m3u8
+#EXTINF:-1 tvg-name="IMPD TV" tvg-country="BR" group-title="Religiosos",IMPD TV (Rede Mundial)
+https://58a4464faef53.streamlock.net/impd/ngrp:impd_all/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Aparecida" tvg-country="BR" group-title="Religiosos",TV Aparecida
+http://168.197.104.22:80/TV_APARECIDA/index.m3u8
+#EXTINF:-1 tvg-name="TV Pai Eterno" tvg-country="BR" group-title="Religiosos",TV Pai Eterno
+http://168.197.104.22:80/TV_PAI_ETERNO/index.m3u8
