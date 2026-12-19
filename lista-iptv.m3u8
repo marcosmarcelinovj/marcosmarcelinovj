@@ -7,12 +7,16 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Nacional",SBT Nacional
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-name="Record",Record
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça",TV Justiça
 http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
 http://186.219.52.187:80/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
+#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família",Rede Família
+http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta (SP)
@@ -65,8 +69,16 @@ http://186.219.52.187:80/jp_news/index.m3u8
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
+http://170.83.16.50/FISH_TV/index.m3u8
+#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
+http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
+https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+#EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BMC News",BMC News
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura",Canal Futura
@@ -75,6 +87,8 @@ http://170.83.16.50/FUTURA/index.m3u8
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV",SESC TV
+http://186.219.52.187/sesc_tv/index.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
@@ -89,6 +103,10 @@ https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVUniversal.br" tvg-name="TV Universal",TV Universal
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
@@ -109,33 +127,37 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m
 https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio ISFM",Rádio ISFM
 https://r16.ciclano.io/proxy/fundac16/stream
-#EXTINF:-1 radio="true" tvg-name="Melphis FM",Melphis FM
-https://player-ssl.painelstream.net:8174/live
 #EXTINF:-1 radio="true" tvg-name="NovaBrasil FM",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Jornal",Rádio Jornal (Recife)
+https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
+#EXTINF:-1 radio="true" tvg-name="Rádio Câmara",Rádio Câmara
+http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova",Rádio Canção Nova
+https://cloud1.cdnseguro.com:20038/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova",Rádio Boa Nova
+https://servidor27-2.brlogic.com:8016/live
+#EXTINF:-1 radio="true" tvg-name="Melphis FM",Melphis FM
+https://player-ssl.painelstream.net:8174/live
 #EXTINF:-1 radio="true" tvg-name="Rádio Super BH",Rádio Super BH
 https://servidor32.brlogic.com:8200/live
 #EXTINF:-1 radio="true" tvg-name="Evangelizar FM",Evangelizar FM
 https://8239.brasilstream.com.br/stream?origem=radios.com.br
-#EXTINF:-1 radio="true" tvg-name="Rádio Jornal",Rádio Jornal (Recife)
-https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 #EXTINF:-1 radio="true" tvg-name="CBN",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Senado",Rádio Senado
 https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Câmara",Rádio Câmara
-http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova",Rádio Canção Nova
-https://cloud1.cdnseguro.com:20038/stream
 #EXTINF:-1 radio="true" tvg-name="Saudade FM",Saudade FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM",Rádio Aparecida FM
 https://aparecida.jmvstream.com/stream
 #EXTINF:-1 radio="true" tvg-name="Rede Vida FM",Rede Vida FM
 https://r15.ciclano.io/proxy/diariofm/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova",Rádio Boa Nova
-https://servidor27-2.brlogic.com:8016/live
+#EXTINF:-1 radio="true" tvg-name="Tribuna FM",Tribuna FM (Petrópolis)
+https://servidor35-2.brlogic.com:7032/live
+#EXTINF:-1 radio="true" tvg-name="Rádio Melodia",Rádio Melodia
+https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo",Rádio Novo Tempo
 https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
