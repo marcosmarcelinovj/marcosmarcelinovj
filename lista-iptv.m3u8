@@ -119,11 +119,11 @@ https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-name="Giro TV News",Giro TV News (Petrópolis)
+#EXTINF:-1 tvg-name="Giro TV News",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Correio da Manhã",TV Correio da Manhã (Petrópolis)
+#EXTINF:-1 tvg-name="TV Correio da Manhã",TV Correio da Manhã
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede Petrópolis",Rede Petrópolis
+#EXTINF:-1 tvg-name="TV Petrópolis",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
