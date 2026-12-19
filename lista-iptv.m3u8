@@ -45,6 +45,8 @@ https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/master.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super",Rede Super
+https://tv02.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi",Canal do Boi
@@ -93,6 +95,8 @@ http://186.219.52.187/sesc_tv/index.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia",TVE Bahia
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
@@ -125,6 +129,10 @@ https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Petrópolis",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+#EXTINF:-1 tvg-name="IMPD TV",IMPD TV
+https://igrejamundial.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Rede Meio Norte",Rede Meio Norte
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
