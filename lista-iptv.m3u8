@@ -69,8 +69,6 @@ http://186.219.52.187:80/jp_news/index.m3u8
 http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
@@ -119,6 +117,14 @@ https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
 #EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-name="Giro TV News",Giro TV News (Petrópolis)
+https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Correio da Manhã",TV Correio da Manhã (Petrópolis)
+https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Petrópolis",Rede Petrópolis
+https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
