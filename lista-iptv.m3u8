@@ -1,5 +1,4 @@
 #EXTM3U url-tvg="https://vinnyoliveira.github.io/epg-br/epg-lite.xml" x-tvg-url="https://vinnyoliveira.github.io/epg-br/epg-lite.xml"
-
 #EXTINF:-1 tvg-id="NovoTempo.br" tvg-name="TV Novo Tempo",TV Novo Tempo
 http://186.219.52.187:80/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura",TV Cultura
@@ -26,6 +25,8 @@ http://186.219.52.187:80/pai_eterno/index.m3u8
 http://186.219.52.187:80/cnt/index.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida",Rede Vida
 http://186.219.52.187:80/rede_vida/index.m3u8
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News",Record News
@@ -50,6 +51,10 @@ http://200.189.113.201/hls/tve.m3u8
 http://186.219.52.187:80/tv_evangelizar/index.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
+#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva",Terra Viva
+https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais",AgroMais
+http://170.83.16.50/AGRO_MAIS/index.m3u8
 #EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL",Canal UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
@@ -58,6 +63,8 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd749
 http://186.219.52.187:80/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
 http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
+https://isaocorp.cloudecast.com/playtv/index.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
@@ -84,8 +91,6 @@ https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w12245116
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
-#EXTINF:-1 radio="true" tvg-name="Rádio Justiça",Rádio Justiça
-https://server01.ouvir.radio.br:8036/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
 https://stream3.svrdedicado.org/8070/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM",Rádio Verdes Mares (Verdinha 92.5 FM)
@@ -100,8 +105,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeiran
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
 #EXTINF:-1 radio="true" tvg-name="Nativa FM",Nativa FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo",Rádio Novo Tempo
-https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Maanaim",Rádio Maanaim
 https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio ISFM",Rádio ISFM
@@ -134,3 +137,5 @@ https://aparecida.jmvstream.com/stream
 https://r15.ciclano.io/proxy/diariofm/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova",Rádio Boa Nova
 https://servidor27-2.brlogic.com:8016/live
+#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo",Rádio Novo Tempo
+https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
