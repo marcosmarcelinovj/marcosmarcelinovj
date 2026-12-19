@@ -186,4 +186,4 @@ https://servidor35-2.brlogic.com:7032/live
 #EXTINF:-1 radio="true" tvg-name="Rádio Melodia",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo",Rádio Novo Tempo
-https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
+https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8
