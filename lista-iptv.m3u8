@@ -133,8 +133,6 @@ https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede Meio Norte",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 tvg-name="TESTE Manutenção",TESTE Manutenção
-https://muse.ai/files/1418568681330376/1149737337859543/60gmpqcozkdslamipkbueehy/manutencao-laranja.mp4
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
