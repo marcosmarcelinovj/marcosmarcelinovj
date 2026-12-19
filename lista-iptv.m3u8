@@ -5,7 +5,7 @@ http://186.219.52.187:80/novo_tempo/index.m3u8
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT RJ",SBT RJ
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Rio",SBT Rio
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP",Record SP
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
@@ -62,7 +62,7 @@ https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYn
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
 #EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL",Canal UOL
-https://video24.mais.uol.com.br/live/6146.m3u8
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News",Jovem Pan News
