@@ -73,7 +73,7 @@ https://isaocorp.cloudecast.com/playtv/index.m3u8
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
-#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
+#EXTINF:-1 tvg-name="Trace Brasil" tvg-logo="https://trace.com.br/wp-content/uploads/2023/07/Logo-Trace-fundo-transparente-1024x249.png",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
@@ -117,73 +117,73 @@ https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
 #EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-name="Geekdot",Geekdot
+#EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://acenetsm.com.br/wp-content/uploads/2024/10/geekdot-1024x251.png",Geekdot
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="Giro TV News",Giro TV News
+#EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://gironews.com.br/wp-content/uploads/2025/03/LOGO-Giro.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Correio da Manhã",TV Correio da Manhã
+#EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://play-lh.googleusercontent.com/4y-giCHClA3IXGyO7wN7Tf0FS6iJoc35_KDVvPhKUUNhYem_a44VagubQ8ZvRVM41-Y",TV Correio da Manhã
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Petrópolis",TV Petrópolis
+#EXTINF:-1 tvg-name="TV Petrópolis" tvg-logo="https://www.acep.com.br/wp-content/uploads/2024/03/Logo-Tv-Petropolis.webp",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-name="IMPD TV",IMPD TV
+#EXTINF:-1 tvg-name="IMPD TV" tvg-logo="https://cubiktv.com/upload/images/impd-tv.png",IMPD TV
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Rede Meio Norte",Rede Meio Norte
+#EXTINF:-1 tvg-name="Rede Meio Norte" tvg-logo="https://tvplus.com.br/images/epg/default/tv_meio_norte.jpg",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 tvg-name="TV Sonata",TV Sonata
+#EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPPGZG5AZpYH5fdiW8zJLZ3A2tVyZfguzX4HwLnJEoD12vR4U-Zvz8UyhqkFzOG-RE58d980mLn9d1Al4zzDUwb4CAEpor6v3uAtUusWkvKynl3AiaWxBLPpgrPyQDEiy50DwU9vSduSlfTbzRPF_BJIsh_n-9_kPcmv70IBiRA-NVJPRFfH2cauZzZMg/s300/TV%20SONATA.webp",TV Sonata
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
-#EXTINF:-1 tvg-name="TV Latinasat",TV Latinasat
+#EXTINF:-1 tvg-name="TV Latinasat" tvg-logo="https://www.latinasat.com.br/logo.png",TV Latinasat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
+#EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat" tvg-logo="https://files.rbt.psi.br/images/site/partners/Verdes%20Campos.png",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
-#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM",Rádio Gospel FM
+#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://api.innovasat-ott.com/storage/channels/gospel-fm-32.png",Rádio Gospel FM
 https://stream3.svrdedicado.org/8070/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM",Rádio Verdes Mares (Verdinha 92.5 FM)
+#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" tvg-logo="https://mikkvawuvibdlfpgvcvw.supabase.co/storage/v1/object/public/attraction-logos/5941af4b-d33f-4d7f-984d-b8284700ceb0/1768332516692.png",Rádio Verdes Mares (Verdinha 92.5 FM)
 https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Meio Norte FM",Meio Norte FM
+#EXTINF:-1 radio="true" tvg-name="Meio Norte FM" tvg-logo="https://dateame.co/public/storage/media/20200706_meio_norte.jpg",Meio Norte FM
 http://webradio.amsolution.com.br:8300/live
-#EXTINF:-1 radio="true" tvg-name="BandNews FM",BandNews FM
+#EXTINF:-1 radio="true" tvg-name="BandNews FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/BandnewsFm.br.webp",BandNews FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Bandeirantes FM",Rádio Bandeirantes FM
+#EXTINF:-1 radio="true" tvg-name="Rádio Bandeirantes FM" tvg-logo="https://radioamantes.com/wp-content/uploads/2026/05/rb_colorido.png",Rádio Bandeirantes FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Band FM",Band FM
+#EXTINF:-1 radio="true" tvg-name="Band FM" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9uW6y1Ts6B1CvXyf2RucOY7ToaN27u3ouMWflqFChdsx6A90ZkLEM4qjC1wFURpHrZ5aIQSx3_CM7iva1wNlBL_aEUoztDcnOgYQieLYTJQjRHkivrPo5O5xSr4phyphenhyphennrYVAtN6Grk0DkeKedkcn0_xfEXyQKwaA0yUF4XraLTMSwSy2VcE76Fr4t1QJB1/w1200-h630-p-k-no-nu/Band%20FM%20Retoma%20Lideran%C3%A7a%20em%20Audi%C3%AAncia%20na%20Grande%20S%C3%A3o%20Paulo%20em%20Pesquisa%20Kantar%20IBOPE%20Media.png",Band FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
-#EXTINF:-1 radio="true" tvg-name="Nativa FM",Nativa FM
+#EXTINF:-1 radio="true" tvg-name="Nativa FM" tvg-logo="https://images.seeklogo.com/logo-png/46/2/nativa-fm-logo-png_seeklogo-464973.png",Nativa FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Maanaim",Rádio Maanaim
+#EXTINF:-1 radio="true" tvg-name="Rádio Maanaim" tvg-logo="https://play-lh.googleusercontent.com/OSJMFXuY7sSVRTCpb4NUYzEdt4e-CH956Phb-mF0Mm9iJktgYtgbQmTd6ZHyjZZpfZiu=w1024",Rádio Maanaim
 https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio ISFM",Rádio ISFM
+#EXTINF:-1 radio="true" tvg-name="Rádio ISFM" tvg-logo="https://visumar.com.br/images/clientes/f06c5e88d9a7086b.png",Rádio ISFM
 https://r16.ciclano.io/proxy/fundac16/stream
-#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM",NovaBrasil FM
+#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://www.123live.com/img/radios/logo_Nova-Brasil-FM_20260627_192639.png",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Jornal",Rádio Jornal (Recife)
+#EXTINF:-1 radio="true" tvg-name="Rádio Jornal" tvg-logo="https://advocaciasanygalvao.com.br/wp-content/uploads/2024/02/logo-radio-jornal.webp",Rádio Jornal (Recife)
 https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
-#EXTINF:-1 radio="true" tvg-name="Rádio Câmara",Rádio Câmara
+#EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://is2-ssl.mzstatic.com/image/thumb/Podcasts123/v4/7a/af/a7/7aafa702-6780-ba0b-984b-33d951da4e36/mza_4053665821556952104.png/500x500bb.jpg",Rádio Câmara
 http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova",Rádio Canção Nova
+#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://images.seeklogo.com/logo-png/25/1/cancao-nova-logo-png_seeklogo-253428.png",Rádio Canção Nova
 https://cloud1.cdnseguro.com:20038/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova",Rádio Boa Nova
+#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova" tvg-logo="https://cdn.aptoide.com/imgs/2/f/e/2fe59f49c6af42346a22ea1dc9a5dbc3_fgraphic.png",Rádio Boa Nova
 https://servidor27-2.brlogic.com:8016/live
-#EXTINF:-1 radio="true" tvg-name="Melphis FM",Melphis FM
+#EXTINF:-1 radio="true" tvg-name="Melphis FM" tvg-logo="https://sintonizeja.com/storage/radios/logos/69d94d98139c2.png",Melphis FM
 https://player-ssl.painelstream.net:8174/live
-#EXTINF:-1 radio="true" tvg-name="Rádio Super BH",Rádio Super BH
+#EXTINF:-1 radio="true" tvg-name="Rádio Super BH" tvg-logo="https://play-lh.googleusercontent.com/51O1P_PANtm8zwjnJ5Sd96oeBD0ZvwkLCBX52ke4IypsX6VKE7aCHgzvjdai72ea5g",Rádio Super BH
 https://servidor32.brlogic.com:8200/live
-#EXTINF:-1 radio="true" tvg-name="Evangelizar FM",Evangelizar FM
+#EXTINF:-1 radio="true" tvg-name="Evangelizar FM" tvg-logo="https://play-lh.googleusercontent.com/uexYw9-vbA3F_vTK4PjKbWhd36qyIhaXeQQjcso-MsNShVUYWo9aYdeyEekPdAoxT30",Evangelizar FM
 https://8239.brasilstream.com.br/stream?origem=radios.com.br
-#EXTINF:-1 radio="true" tvg-name="CBN",CBN
+#EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://static-media.streema.com/media/cache/6e/35/6e353f54139f0de02dd577cf8ac8cb64.jpg",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Senado",Rádio Senado
+#EXTINF:-1 radio="true" tvg-name="Rádio Senado" tvg-logo="https://www.senado.gov.br/noticias/radio-20anos/img/radio20.png",Rádio Senado
 https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia",Rádio Itatiaia
+#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://institutodds.org/wp-content/uploads/2024/07/7.-Radio_Itatiaia_logo_2022.png",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
-#EXTINF:-1 radio="true" tvg-name="Saudade FM",Saudade FM
+#EXTINF:-1 radio="true" tvg-name="Saudade FM" tvg-logo="https://tudoradio.com/img/uploads/noticias/6a8864c2e7f99.png",Saudade FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM",Rádio Aparecida FM
+#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://images.seeklogo.com/logo-png/18/1/radio-aparecida-fm-90-9-logo-png_seeklogo-184316.png",Rádio Aparecida FM
 https://aparecida.jmvstream.com/stream
-#EXTINF:-1 radio="true" tvg-name="Rede Vida FM",Rede Vida FM
+#EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeVida.br.webp",Rede Vida FM
 https://r15.ciclano.io/proxy/diariofm/stream
-#EXTINF:-1 radio="true" tvg-name="Tribuna FM",Tribuna FM (Petrópolis)
+#EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://play-lh.googleusercontent.com/j34_5vCW1Af1vQUm4p6Khxw2m9ONUfangCNHTJFckKEjKdQlNvVURFVpcTZKiKjCqw",Tribuna FM (Petrópolis)
 https://servidor35-2.brlogic.com:7032/live
-#EXTINF:-1 radio="true" tvg-name="Rádio Melodia",Rádio Melodia
+#EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/787/radio-melodia2.ceaea697.png",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo",Rádio Novo Tempo
+#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NovoTempo.br.webp",Rádio Novo Tempo
 https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8
