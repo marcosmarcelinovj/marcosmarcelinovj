@@ -183,6 +183,16 @@ https://aparecida.jmvstream.com/stream
 https://r15.ciclano.io/proxy/diariofm/stream
 #EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://platform-upload.cdn-brlogic.com/250264/logo/48a04f3a56598b7ee6cf6b46a854e23f.jpg",Tribuna FM (Petrópolis)
 https://servidor35-2.brlogic.com:7032/live
+#EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://bnirj.com.br/midia/logos/jb-fm.png",JBFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
+#EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://opldigital.com/wp-content/uploads/2024/11/Logos_Mi%CC%81dias_Alpha_FM.png",Alpha FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
+#EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://papelsemente.com.br/wp-content/uploads/2023/06/jovem_pan_logo.png",Jovem Pan FM
+https://stream.zeno.fm/c45wbq2us3buv
+#EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://worldradiomap.com/br/images/ebc-mec.svg",Rádio MEC
+https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://ouvirradioonline.com.br/logos/radio_logo_16813.png",Rádio Cultura FM
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://play-lh.googleusercontent.com/iVvhFNWEVviVw9FlNDWPsjbFkZs1MfgGViX-gxpscmH5LvMdh5euqEpOB35MpQNwag4=s512",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NovoTempo.br.webp",Rádio Novo Tempo
