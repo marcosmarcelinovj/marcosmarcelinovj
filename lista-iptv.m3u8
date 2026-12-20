@@ -130,7 +130,7 @@ https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede Meio Norte",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-name="TV Sonata",TV Sonata
-https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-name="TV Latinasat",TV Latinasat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat",Rede Verdes Campos Sat
