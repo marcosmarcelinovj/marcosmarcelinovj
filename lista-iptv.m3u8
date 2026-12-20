@@ -177,7 +177,7 @@ https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
 https://8903.brasilstream.com.br/stream
 #EXTINF:-1 radio="true" tvg-name="Saudade FM" tvg-logo="https://tudoradio.com/img/uploads/noticias/6a8864c2e7f99.png",Saudade FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://images.seeklogo.com/logo-png/18/1/radio-aparecida-fm-90-9-logo-png_seeklogo-184316.png",Rádio Aparecida FM
+#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAparecida.br.webp",Rádio Aparecida FM
 https://aparecida.jmvstream.com/stream
 #EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeVida.br.webp",Rede Vida FM
 https://r15.ciclano.io/proxy/diariofm/stream
