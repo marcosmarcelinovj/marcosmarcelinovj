@@ -189,9 +189,9 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
 #EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://papelsemente.com.br/wp-content/uploads/2023/06/jovem_pan_logo.png",Jovem Pan FM
 https://stream.zeno.fm/c45wbq2us3buv
-#EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://worldradiomap.com/br/images/ebc-mec.svg",Rádio MEC
+#EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://radiostationnet.com/images/station-logo/r/60239-rdiomecfm.jpeg",Rádio MEC
 https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://ouvirradioonline.com.br/logos/radio_logo_16813.png",Rádio Cultura FM
+#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://play-lh.googleusercontent.com/LsO36fLtRUdS86aNrGwkwnscwCoHF9G1ew8uMbeUP0fXgApkNBbS3jikSm80uu8GhAY",Rádio Cultura FM
 https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
 #EXTINF:-1 radio="true" tvg-name="Classic Pan" tvg-logo="https://datas.radiopod.app/logos/classic-pan.png",Classic Pan
 https://stream.zeno.fm/rtk4pzcome3vv
