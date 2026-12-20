@@ -73,7 +73,7 @@ https://isaocorp.cloudecast.com/playtv/index.m3u8
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
-#EXTINF:-1 tvg-name="Trace Brasil" tvg-logo="https://trace.com.br/wp-content/uploads/2023/07/Logo-Trace-fundo-transparente-1024x249.png",Trace Brasil
+#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
