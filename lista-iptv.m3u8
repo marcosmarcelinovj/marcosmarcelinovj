@@ -156,7 +156,7 @@ https://r16.ciclano.io/proxy/fundac16/stream
 #EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Jornal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-jornal.png",Rádio Jornal (Recife)
-https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
+https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-camara.png",Rádio Câmara
 http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
