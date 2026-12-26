@@ -94,7 +94,7 @@ http://186.219.52.187/sesc_tv/index.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
-https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
