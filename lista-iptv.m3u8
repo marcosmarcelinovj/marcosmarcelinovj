@@ -133,6 +133,8 @@ https://maystreaming.cloudecast.com/redemeio/index.m3u8
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-name="TV Latinasat" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-latinasat.png",TV Latinasat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA7383.jpg",Rede UTV Brasil
+https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rede Verdes Campos Sat" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-verdes-campos-sat.png",Rede Verdes Campos Sat
 https://player.rpmhost.com.br/proxy/8094
 #EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-gospel-fm.png",Rádio Gospel FM
@@ -155,8 +157,6 @@ https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
 https://r16.ciclano.io/proxy/fundac16/stream
 #EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Jornal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-jornal.png",Rádio Jornal (Recife)
-https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-camara.png",Rádio Câmara
 http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
