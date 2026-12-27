@@ -85,6 +85,8 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura",Canal Futura
 http://186.219.52.187/futura/index.m3u8
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum",TV Rá-Tim-Bum
+http://186.219.52.187/ratimbum/index.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast",Cultura Fast
@@ -131,6 +133,8 @@ https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
 https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 #EXTINF:-1 tvg-name="Vivax TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/vivax-tv.png",Vivax TV
 https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
+#EXTINF:-1 tvg-name="Agro Canal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA1765.jpg",Agro Canal
+http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/geekdot.png",Geekdot
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-sonata.png",TV Sonata
@@ -155,14 +159,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-itatiaia.png",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-verdinha-92-5-fm.png",Rádio Verdes Mares (Verdinha 92.5 FM)
-https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Band FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/band-fm.png",Band FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
 #EXTINF:-1 radio="true" tvg-name="Nativa FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/nativa-fm.png",Nativa FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Saudade FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/saudade-fm.png",Saudade FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/alpha-fm.png",Alpha FM
