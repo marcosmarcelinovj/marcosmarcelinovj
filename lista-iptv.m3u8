@@ -3,86 +3,70 @@
 http://186.219.52.187:80/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Rio",SBT Rio
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP",Record SP
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça",TV Justiça
-http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
-http://186.219.52.187:80/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
-#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família",Rede Família
-http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov",Canal Gov
-https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta (SP)
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
-#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV (PA)
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno",TV Pai Eterno
-http://186.219.52.187:80/pai_eterno/index.m3u8
 #EXTINF:-1 tvg-id="Cnt.br" tvg-name="CNT",CNT
 http://186.219.52.187:80/cnt/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida",Rede Vida
-http://186.219.52.187:80/rede_vida/index.m3u8
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
-https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV",RIT TV
-https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News",Record News
-https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil",TV Brasil
-https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel",Rede Gospel
-https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21",Rede Século 21
-http://186.219.52.187/seculo21/index.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
-http://170.83.16.50/CANCAO_NOVA/index.m3u8
-#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super",Rede Super
-https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
-#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
-https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi",Canal do Boi
-http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família",Rede Família
+http://186.219.52.187/rede_familia/index.m3u8
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
+https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV (PA)
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV",Fonte TV (GO)
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar",TV Evangelizar
-http://186.219.52.187:80/tv_evangelizar/index.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
+https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News",Jovem Pan News
+http://186.219.52.187:80/jp_news/index.m3u8
+#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+#EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BMC News",BMC News
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
+https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
+http://170.83.16.50/WOOHOO/index.m3u8
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
+http://170.83.16.50/FISH_TV/index.m3u8
+#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
+https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva",Terra Viva
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
-#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News",Jovem Pan News
-http://186.219.52.187:80/jp_news/index.m3u8
-#EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
-http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
-https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
-http://170.83.16.50/FISH_TV/index.m3u8
-#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
-http://170.83.16.50/WOOHOO/index.m3u8
-#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
-https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
-#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
-https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BMC News",BMC News
-https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
-#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
-https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi",Canal do Boi
+http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura",Canal Futura
 http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum",TV Rá-Tim-Bum
@@ -93,16 +77,16 @@ https://canaleducacao-stream.ebc.com.br/index.m3u8
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV",SESC TV
 http://186.219.52.187/sesc_tv/index.m3u8
-#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas",Rede Minas
-https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
-https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat",Amazon Sat
-https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
-https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV",Fonte TV (GO)
-https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
+http://186.219.52.187:80/tv_senado/index.m3u8
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça",TV Justiça
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Runtime.br" tvg-name="Runtime",Runtime
@@ -117,8 +101,24 @@ https://run-cr-br.otteravision.com/run/cr_br/cr_br.m3u8
 https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 #EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="Runtime Romance",Runtime Romance
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
-#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
-https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
+http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida",Rede Vida
+http://186.219.52.187:80/rede_vida/index.m3u8
+#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno",TV Pai Eterno
+http://186.219.52.187:80/pai_eterno/index.m3u8
+#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar",TV Evangelizar
+http://186.219.52.187:80/tv_evangelizar/index.m3u8
+#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super",Rede Super
+https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
+#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV",RIT TV
+https://acesso.ecast.site:3648/live/ritlive.m3u8
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel",Rede Gospel
+https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21",Rede Século 21
+http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/giro-tv-news.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-correio-da-manha.png",TV Correio da Manhã
