@@ -159,6 +159,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-itatiaia.png",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-globo.png",Rádio Globo
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Manchete" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-manchete.png",Rádio Manchete
+https://8410.brasilstream.com.br/stream?origem=site
 #EXTINF:-1 radio="true" tvg-name="Band FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/band-fm.png",Band FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
 #EXTINF:-1 radio="true" tvg-name="Nativa FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/nativa-fm.png",Nativa FM
@@ -179,18 +183,14 @@ https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
 http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Senado" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-senado.png",Rádio Senado
 https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-gospel-fm.png",Rádio Gospel FM
-https://stream3.svrdedicado.org/8070/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
 https://cloud1.cdnseguro.com:20038/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-boa-nova.png",Rádio Boa Nova
-https://servidor27-2.brlogic.com:8016/live
-#EXTINF:-1 radio="true" tvg-name="Evangelizar FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/evangelizar-fm.png",Evangelizar FM
-https://8239.brasilstream.com.br/stream?origem=radios.com.br
 #EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-aparecida-fm.png",Rádio Aparecida FM
 https://aparecida.jmvstream.com/stream
 #EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-vida-fm.png",Rede Vida FM
 https://r15.ciclano.io/proxy/diariofm/stream
+#EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/93-fm.png",93 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
 #EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jbfm.png",JBFM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
 #EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tribuna-fm.png",Tribuna FM (Petrópolis)
