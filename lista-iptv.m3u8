@@ -147,52 +147,52 @@ https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 #EXTINF:-1 tvg-name="TV Maanaim" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-maanaim.png",TV Maanaim
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-gospel-fm.png",Rádio Gospel FM
-https://stream3.svrdedicado.org/8070/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-verdinha-92-5-fm.png",Rádio Verdes Mares (Verdinha 92.5 FM)
-https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="BandNews FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/bandnews-fm.png",BandNews FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Bandeirantes FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-bandeirantes-fm.png",Rádio Bandeirantes FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-itatiaia.png",Rádio Itatiaia
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Verdinha 92.5 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-verdinha-92-5-fm.png",Rádio Verdes Mares (Verdinha 92.5 FM)
+https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Band FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/band-fm.png",Band FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
 #EXTINF:-1 radio="true" tvg-name="Nativa FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/nativa-fm.png",Nativa FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-camara.png",Rádio Câmara
-http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
-https://cloud1.cdnseguro.com:20038/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-boa-nova.png",Rádio Boa Nova
-https://servidor27-2.brlogic.com:8016/live
-#EXTINF:-1 radio="true" tvg-name="Evangelizar FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/evangelizar-fm.png",Evangelizar FM
-https://8239.brasilstream.com.br/stream?origem=radios.com.br
-#EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
-https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Senado" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-senado.png",Rádio Senado
-https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-itatiaia.png",Rádio Itatiaia
-https://8903.brasilstream.com.br/stream
 #EXTINF:-1 radio="true" tvg-name="Saudade FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/saudade-fm.png",Saudade FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-aparecida-fm.png",Rádio Aparecida FM
-https://aparecida.jmvstream.com/stream
-#EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-vida-fm.png",Rede Vida FM
-https://r15.ciclano.io/proxy/diariofm/stream
-#EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jbfm.png",JBFM
-https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
+#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/alpha-fm.png",Alpha FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
+#EXTINF:-1 radio="true" tvg-name="Classic Pan" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/classic-pan.png",Classic Pan
+https://stream.zeno.fm/rtk4pzcome3vv
 #EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jovem-pan-fm.png",Jovem Pan FM
 https://stream.zeno.fm/c45wbq2us3buv
 #EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-mec.png",Rádio MEC
 https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cultura-fm.png",Rádio Cultura FM
 https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
-#EXTINF:-1 radio="true" tvg-name="Classic Pan" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/classic-pan.png",Classic Pan
-https://stream.zeno.fm/rtk4pzcome3vv
+#EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-camara.png",Rádio Câmara
+http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Senado" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-senado.png",Rádio Senado
+https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-gospel-fm.png",Rádio Gospel FM
+https://stream3.svrdedicado.org/8070/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
+https://cloud1.cdnseguro.com:20038/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Boa Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-boa-nova.png",Rádio Boa Nova
+https://servidor27-2.brlogic.com:8016/live
+#EXTINF:-1 radio="true" tvg-name="Evangelizar FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/evangelizar-fm.png",Evangelizar FM
+https://8239.brasilstream.com.br/stream?origem=radios.com.br
+#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-aparecida-fm.png",Rádio Aparecida FM
+https://aparecida.jmvstream.com/stream
+#EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-vida-fm.png",Rede Vida FM
+https://r15.ciclano.io/proxy/diariofm/stream
+#EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jbfm.png",JBFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
 #EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tribuna-fm.png",Tribuna FM (Petrópolis)
 https://servidor35-2.brlogic.com:7032/live
 #EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-melodia.png",Rádio Melodia
