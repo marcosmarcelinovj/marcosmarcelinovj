@@ -199,3 +199,5 @@ https://servidor35-2.brlogic.com:7032/live
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-novo-tempo.png",Rádio Novo Tempo
 https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NickelodeonTeen.br" tvg-name="Nickelodeon Teen",Nickelodeon Teen
+https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
