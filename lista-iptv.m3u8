@@ -47,6 +47,10 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
 http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTvEsportes.br" tvg-name="Pluto TV Esportes",Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="PlutoTvTurbo.br" tvg-name="Pluto TV Turbo",Turbo
+https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
@@ -55,6 +59,10 @@ http://170.83.16.50/FISH_TV/index.m3u8
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 #EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="MtvPlutoTv.br" tvg-name="MTV Pluto TV",MTV
+https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
+#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil",TikTok Radio Brasil
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva",Terra Viva
@@ -127,6 +135,26 @@ https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 #EXTINF:-1 tvg-id="PlutoTvAnimeAcao.br" tvg-name="Pluto TV Anime Ação",Anime Ação
 https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
+#EXTINF:-1 tvg-id="PlutoTvNatureza.br" tvg-name="Pluto TV Natureza",Natureza
+https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
+#EXTINF:-1 tvg-id="PlutoTvAnimais.br" tvg-name="Pluto TV Animais",Animais
+https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
+#EXTINF:-1 tvg-id="PlutoTvHistoria.br" tvg-name="Pluto TV História",História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 tvg-id="PlutoTvViagens.br" tvg-name="Pluto TV Viagens",Viagens
+https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
+#EXTINF:-1 tvg-id="PlutoTvPaisagensPorStingray.br" tvg-name="Pluto TV Paisagens por Stingray",Paisagens por Stingray
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
+#EXTINF:-1 tvg-id="PlutoTvCozinha.br" tvg-name="Pluto TV Cozinha",Cozinha
+https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
+#EXTINF:-1 tvg-id="PlutoTvVidaReal.br" tvg-name="Pluto TV Vida Real",Vida Real
+https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+#EXTINF:-1 tvg-id="PlutoTvNegocioFechado.br" tvg-name="Pluto TV Negócio Fechado",Negócio Fechado
+https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
+#EXTINF:-1 tvg-id="AcumuladoresObsessivos.br" tvg-name="Acumuladores Obsessivos",Acumuladores Obsessivos
+https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8
+#EXTINF:-1 tvg-id="MtvCatfish.br" tvg-name="MTV Catfish",MTV Catfish
+https://jmp2.uk/plu-6177fe76691b2e000702c7fc.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
@@ -155,40 +183,12 @@ https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
 #EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Bandeirantes FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-bandeirantes-fm.png",Rádio Bandeirantes FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-itatiaia.png",Rádio Itatiaia
-https://8903.brasilstream.com.br/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-globo.png",Rádio Globo
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Manchete" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-manchete.png",Rádio Manchete
 https://8410.brasilstream.com.br/stream?origem=site
-#EXTINF:-1 radio="true" tvg-name="Band FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/band-fm.png",Band FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
-#EXTINF:-1 radio="true" tvg-name="Nativa FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/nativa-fm.png",Nativa FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
-#EXTINF:-1 radio="true" tvg-name="NovaBrasil FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/novabrasil-fm.png",NovaBrasil FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/alpha-fm.png",Alpha FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
-#EXTINF:-1 radio="true" tvg-name="Classic Pan" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/classic-pan.png",Classic Pan
-https://stream.zeno.fm/rtk4pzcome3vv
 #EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jovem-pan-fm.png",Jovem Pan FM
 https://stream.zeno.fm/c45wbq2us3buv
-#EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-mec.png",Rádio MEC
-https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cultura-fm.png",Rádio Cultura FM
-https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Câmara" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-camara.png",Rádio Câmara
-http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Senado" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-senado.png",Rádio Senado
-https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="Rádio Canção Nova" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-cancao-nova.png",Rádio Canção Nova
-https://cloud1.cdnseguro.com:20038/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Aparecida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-aparecida-fm.png",Rádio Aparecida FM
-https://aparecida.jmvstream.com/stream
-#EXTINF:-1 radio="true" tvg-name="Rede Vida FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-vida-fm.png",Rede Vida FM
-https://r15.ciclano.io/proxy/diariofm/stream
 #EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/93-fm.png",93 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
 #EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jbfm.png",JBFM
