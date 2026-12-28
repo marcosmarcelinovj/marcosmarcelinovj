@@ -47,10 +47,6 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
 http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-id="PlutoTvEsportes.br" tvg-name="Pluto TV Esportes",Esportes
-https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
-#EXTINF:-1 tvg-id="PlutoTvTurbo.br" tvg-name="Pluto TV Turbo",Turbo
-https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
@@ -131,6 +127,8 @@ https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
 https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
 #EXTINF:-1 tvg-id="PlutoTvInvestigacao.br" tvg-name="Pluto TV Investigação",Investigação
 https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
+#EXTINF:-1 tvg-id="PlutoTvRetro.br" tvg-name="Pluto TV Retrô",Retrô
+https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
 #EXTINF:-1 tvg-id="PlutoTvAnime.br" tvg-name="Pluto TV Anime",Anime
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 #EXTINF:-1 tvg-id="PlutoTvAnimeAcao.br" tvg-name="Pluto TV Anime Ação",Anime Ação
@@ -141,6 +139,8 @@ https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
 https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
 #EXTINF:-1 tvg-id="PlutoTvHistoria.br" tvg-name="Pluto TV História",História
 https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 tvg-id="PlutoTvMisterios.br" tvg-name="Pluto TV Mistérios",Mistérios
+https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
 #EXTINF:-1 tvg-id="PlutoTvViagens.br" tvg-name="Pluto TV Viagens",Viagens
 https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
 #EXTINF:-1 tvg-id="PlutoTvPaisagensPorStingray.br" tvg-name="Pluto TV Paisagens por Stingray",Paisagens por Stingray
