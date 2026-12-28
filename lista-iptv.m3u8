@@ -61,6 +61,8 @@ https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYn
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbrpt-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="Acelerados.br" tvg-name="Acelerados",Acelerados
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68aaf0b15782a2a2110c32a4
+#EXTINF:-1 tvg-id="Desimpedidos.br" tvg-name="Desimpedidos",Desimpedidos
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68aaf340cb9c5f033202b3a8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
@@ -121,8 +123,6 @@ https://amg00740-sofa-amg00740c7-lg-br-7305.playouts.now.amagi.tv/playlist.m3u8
 https://amg00740-sofa-amg00740c8-lg-br-7321.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RBTV.br" tvg-name="RBTV",RBTV
 https://redebrasileira.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Like.br" tvg-name="L!ke",L!ke
-https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-id="Masterchef.br" tvg-name="MasterChef Brasil",MasterChef Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneSharkTankBrasil.br" tvg-name="Sony One Shark Tank Brasil",Shark Tank Brasil
