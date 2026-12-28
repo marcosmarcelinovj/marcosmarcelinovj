@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-id="NovoTempo.br" tvg-name="TV Novo Tempo",TV Novo Tempo
 http://186.219.52.187:80/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura",TV Cultura
-https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+http://186.219.52.187/cultura/index.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Rio",SBT Rio
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP",Record SP
@@ -10,7 +10,7 @@ https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta (SP)
-https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
+http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="Cnt.br" tvg-name="CNT",CNT
 http://186.219.52.187:80/cnt/index.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil",Rede Brasil
@@ -18,7 +18,7 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família",Rede Família
 http://186.219.52.187/rede_familia/index.m3u8
 #EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil",TV Brasil
-https://tvbrasil-stream.ebc.com.br/index.m3u8
+http://186.219.52.187/tv_brasil/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 #EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV (PA)
@@ -46,7 +46,7 @@ http://186.219.52.187:80/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News",Record News
-https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+http://186.219.52.187/record_news/index.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
@@ -78,7 +78,7 @@ https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYn
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
 #EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi",Canal do Boi
-http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+http://186.219.52.187/canal_do_boi/index.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura",Canal Futura
 http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum",TV Rá-Tim-Bum
@@ -94,11 +94,11 @@ http://186.219.52.187/sesc_tv/index.m3u8
 #EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
+http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
 http://186.219.52.187:80/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça",TV Justiça
-http://170.83.16.50/TV_JUSTICA/index.m3u8
+http://186.219.52.187/tv_justica/index.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="Runtime.br" tvg-name="Runtime",Runtime
@@ -130,7 +130,7 @@ https://spt-sonyonesharktankbrasil-1-br.lg.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
-http://170.83.16.50/CANCAO_NOVA/index.m3u8
+http://186.219.52.187/cancao_nova/index.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida",Rede Vida
 http://186.219.52.187:80/rede_vida/index.m3u8
 #EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno",TV Pai Eterno
