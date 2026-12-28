@@ -173,14 +173,14 @@ https://acesso.ecast.site:3648/live/ritlive.m3u8
 https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21",Rede Século 21
 http://186.219.52.187/seculo21/index.m3u8
+#EXTINF:-1 tvg-id="BandnewsFm.br" tvg-name="BandNews FM",BandNews FM
+https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/playlist.m3u8
 #EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/giro-tv-news.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-correio-da-manha.png",TV Correio da Manhã
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Petrópolis" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-petropolis.png",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 radio="true" tvg-name="BandNews FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/bandnews-fm.png",BandNews FM
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-globo.png",Rádio Globo
