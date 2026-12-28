@@ -33,6 +33,14 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV",Fonte TV (GO)
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube (PE)
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+#EXTINF:-1 tvg-id="RecordtvVilaReal.br" tvg-name="TV Vila Real",TV Vila Real
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News",Jovem Pan News
 http://186.219.52.187:80/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
@@ -41,8 +49,6 @@ https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-#EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BMC News",BMC News
-https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
@@ -53,12 +59,8 @@ http://170.83.16.50/WOOHOO/index.m3u8
 http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 tvg-name="Trace Brasil",Trace Brasil
+#EXTINF:-1 tvg-id="RacerBrasil.br" tvg-name="Trace Brasil",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-id="MtvPlutoTv.br" tvg-name="MTV Pluto TV",MTV
-https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil",TikTok Radio Brasil
-https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva",Terra Viva
@@ -71,18 +73,14 @@ http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum",TV Rá-Tim-Bum
 http://186.219.52.187/ratimbum/index.m3u8
-#EXTINF:-1 tvg-id="NickelodeonClassico.br" tvg-name="Nickelodeon Clássico",Nickelodeon Clássico
-https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
-#EXTINF:-1 tvg-id="NickelodeonToons.br" tvg-name="Nickelodeon Toons",Nickelodeon Toons
-https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
-#EXTINF:-1 tvg-id="PlutoTvDesenhosClassicos.br" tvg-name="Pluto TV Desenhos Clássicos",Desenhos Clássicos
-https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV",SESC TV
 http://186.219.52.187/sesc_tv/index.m3u8
+#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
+https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
@@ -103,58 +101,8 @@ https://run-cr-br.otteravision.com/run/cr_br/cr_br.m3u8
 https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 #EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="Runtime Romance",Runtime Romance
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCineSucessos.br" tvg-name="Pluto TV Cine Sucessos",Cine Sucessos
-https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
-#EXTINF:-1 tvg-id="PlutoTvFilmesAcao.br" tvg-name="Pluto TV Filmes Ação",Filmes Ação
-https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCineComedia.br" tvg-name="Pluto TV Cine Comédia",Cine Comédia
-https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCineComediaRomantica.br" tvg-name="Pluto TV Cine Comédia Romântica",Cine Comédia Romântica
-https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCineRomance.br" tvg-name="Pluto TV Cine Romance",Cine Romance
-https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCineFamilia.br" tvg-name="Pluto TV Cine Família",Cine Família
-https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
-#EXTINF:-1 tvg-id="PlutoTvFilmesNacionais.br" tvg-name="Pluto TV Filmes Nacionais",Filmes Nacionais
-https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
-#EXTINF:-1 tvg-id="PlutoTvFilmesAventura.br" tvg-name="Pluto TV Filmes Aventura",Filmes Aventura
-https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
-#EXTINF:-1 tvg-id="PlutoTvSeriesComedia.br" tvg-name="Pluto TV Séries Comédia",Séries Comédia
-https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
-#EXTINF:-1 tvg-id="PlutoTvSeriesCriminais.br" tvg-name="Pluto TV Séries Criminais",Séries Criminais
-https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
-#EXTINF:-1 tvg-id="PlutoTvNovelas.br" tvg-name="Pluto TV Novelas",Novelas
-https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
-#EXTINF:-1 tvg-id="PlutoTvPolicial.br" tvg-name="Pluto TV Policial",Policial
-https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
-#EXTINF:-1 tvg-id="PlutoTvRetro.br" tvg-name="Pluto TV Retrô",Retrô
-https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
-#EXTINF:-1 tvg-id="PlutoTvAnime.br" tvg-name="Pluto TV Anime",Anime
-https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
-#EXTINF:-1 tvg-id="PlutoTvAnimeAcao.br" tvg-name="Pluto TV Anime Ação",Anime Ação
-https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
-#EXTINF:-1 tvg-id="PlutoTvNatureza.br" tvg-name="Pluto TV Natureza",Natureza
-https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
-#EXTINF:-1 tvg-id="PlutoTvAnimais.br" tvg-name="Pluto TV Animais",Animais
-https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
-#EXTINF:-1 tvg-id="PlutoTvHistoria.br" tvg-name="Pluto TV História",História
-https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
-#EXTINF:-1 tvg-id="PlutoTvMisterios.br" tvg-name="Pluto TV Mistérios",Mistérios
-https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
-#EXTINF:-1 tvg-id="PlutoTvViagens.br" tvg-name="Pluto TV Viagens",Viagens
-https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
-#EXTINF:-1 tvg-id="PlutoTvPaisagensPorStingray.br" tvg-name="Pluto TV Paisagens por Stingray",Paisagens por Stingray
-https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
-#EXTINF:-1 tvg-id="PlutoTvCozinha.br" tvg-name="Pluto TV Cozinha",Cozinha
-https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
-#EXTINF:-1 tvg-id="PlutoTvVidaReal.br" tvg-name="Pluto TV Vida Real",Vida Real
-https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
-#EXTINF:-1 tvg-id="PlutoTvNegocioFechado.br" tvg-name="Pluto TV Negócio Fechado",Negócio Fechado
-https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
-#EXTINF:-1 tvg-id="AcumuladoresObsessivos.br" tvg-name="Acumuladores Obsessivos",Acumuladores Obsessivos
-https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8
-#EXTINF:-1 tvg-id="MtvAreYouTheOne.br" tvg-name="MTV Are You The One?",MTV Are You The One?
-https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network",MyTime Movie Network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
@@ -181,6 +129,58 @@ https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Petrópolis" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-petropolis.png",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA7383.jpg",Rede UTV Brasil
+https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="EUTV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/eutv.png",EUTV
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
+#EXTINF:-1 tvg-name="Vivax TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/vivax-tv.png",Vivax TV
+https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Meio Norte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-meio-norte.png",Rede Meio Norte
+https://maystreaming.cloudecast.com/redemeio/index.m3u8
+#EXTINF:-1 tvg-name="Feliz TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/feliz-tv.png",Feliz TV
+https://video01.logicahost.com.br/tvfeliz/tvfeliz/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Horizonte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-horizonte.png",TV Horizonte
+https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
+#EXTINF:-1 tvg-name="Adesso TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/adesso-tv.png",Adesso TV
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+#EXTINF:-1 tvg-name="Aratu On" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/aratu-on.png",Aratu On
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 tvg-name="Bem Mais TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/bem-mais-tv.png",Bem Mais TV
+https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 38" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/canal-38.png",Canal 38
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+#EXTINF:-1 tvg-name="Plena TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/plena-tv.png",Plena TV
+https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede NGT" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-ngt.png",Rede NGT
+https://isaocorp.cloudecast.com/ngt/index.m3u8
+#EXTINF:-1 tvg-name="Rede SPTV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-sptv.png",Rede SPTV
+https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+#EXTINF:-1 tvg-name="RedeTV! Mais" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/redetv-mais.png",RedeTV! Mais
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="STZ TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/stz-tv.png",STZ TV
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Aliança Catarinense" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-alianca-catarinense.png",TV Aliança Catarinense
+https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Caravelas" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-caravelas.png",TV Caravelas
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
+#EXTINF:-1 tvg-name="TVNBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tvnbn.png",TVNBN
+https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
+#EXTINF:-1 tvg-name="TVídeoNews" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tvideonews.png",TVídeoNews
+https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/geekdot.png",Geekdot
+https://stream.ichibansys.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-sonata.png",TV Sonata
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
+#EXTINF:-1 tvg-name="TV Latinasat" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-latinasat.png",TV Latinasat
+https://www.latinasat.com.br/hls/live/stream/index.m3u8
+#EXTINF:-1 tvg-name="Agro Canal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA1765.jpg",Agro Canal
+http://186.219.52.187/agro_canal/index.m3u8
+#EXTINF:-1 tvg-name="TV Padre Cícero" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-padre-cicero.png",TV Padre Cícero
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Maanaim" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-maanaim.png",TV Maanaim
+https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+#EXTINF:-1 tvg-name="IMPD TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/impd-tv.png",IMPD TV
+https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-globo.png",Rádio Globo
