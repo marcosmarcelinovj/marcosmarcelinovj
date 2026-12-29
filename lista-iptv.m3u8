@@ -147,55 +147,55 @@ https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-id="BandnewsFm.br" tvg-name="BandNews FM",BandNews FM
 https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/playlist.m3u8
-#EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/giro-tv-news.png",Giro TV News
+#EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/giro-tv-news.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-correio-da-manha.png",TV Correio da Manhã
+#EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-correio-da-manha.png",TV Correio da Manhã
 https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Petrópolis" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-petropolis.png",TV Petrópolis
+#EXTINF:-1 tvg-name="TV Petrópolis" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-petropolis.png",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA7383.jpg",Rede UTV Brasil
+#EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-utv-brasil.png",Rede UTV Brasil
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede Meio Norte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-meio-norte.png",Rede Meio Norte
+#EXTINF:-1 tvg-name="Rede Meio Norte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-meio-norte.png",Rede Meio Norte
 https://maystreaming.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 tvg-name="Feliz TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/feliz-tv.png",Feliz TV
+#EXTINF:-1 tvg-name="Feliz TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/feliz-tv.png",Feliz TV
 https://video01.logicahost.com.br/tvfeliz/tvfeliz/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Horizonte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-horizonte.png",TV Horizonte
+#EXTINF:-1 tvg-name="TV Horizonte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-horizonte.png",TV Horizonte
 https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
-#EXTINF:-1 tvg-name="Aratu On" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/aratu-on.png",Aratu On
+#EXTINF:-1 tvg-name="Aratu On" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/aratu-on.png",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede NGT" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/rede-ngt.png",Rede NGT
+#EXTINF:-1 tvg-name="Rede NGT" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-ngt.png",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-name="RedeTV! Mais" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/redetv-mais.png",RedeTV! Mais
+#EXTINF:-1 tvg-name="RedeTV! Mais" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/redetv-mais.png",RedeTV! Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
-#EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/geekdot.png",Geekdot
+#EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/geekdot.png",Geekdot
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-sonata.png",TV Sonata
+#EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-sonata.png",TV Sonata
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
-#EXTINF:-1 tvg-name="TV Latinasat" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-latinasat.png",TV Latinasat
+#EXTINF:-1 tvg-name="TV Latinasat" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-latinasat.png",TV Latinasat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 tvg-name="Agro Canal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/IMG-20261227-WA1765.jpg",Agro Canal
+#EXTINF:-1 tvg-name="Agro Canal" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/agro-canal.png",Agro Canal
 http://186.219.52.187/agro_canal/index.m3u8
-#EXTINF:-1 tvg-name="TV Padre Cícero" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-padre-cicero.png",TV Padre Cícero
+#EXTINF:-1 tvg-name="TV Padre Cícero" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-padre-cicero.png",TV Padre Cícero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Maanaim" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tv-maanaim.png",TV Maanaim
+#EXTINF:-1 tvg-name="TV Maanaim" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-maanaim.png",TV Maanaim
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
-#EXTINF:-1 tvg-name="IMPD TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/impd-tv.png",IMPD TV
+#EXTINF:-1 tvg-name="IMPD TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/impd-tv.png",IMPD TV
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/cbn.png",CBN
+#EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/cbn.png",CBN
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-globo.png",Rádio Globo
+#EXTINF:-1 radio="true" tvg-name="Rádio Globo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-globo.png",Rádio Globo
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Manchete" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-manchete.png",Rádio Manchete
+#EXTINF:-1 radio="true" tvg-name="Rádio Manchete" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-manchete.png",Rádio Manchete
 https://8410.brasilstream.com.br/stream?origem=site
-#EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jovem-pan-fm.png",Jovem Pan FM
+#EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/jovem-pan-fm.png",Jovem Pan FM
 https://stream.zeno.fm/c45wbq2us3buv
-#EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/93-fm.png",93 FM
+#EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/93-fm.png",93 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
-#EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/jbfm.png",JBFM
+#EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/jbfm.png",JBFM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
-#EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/tribuna-fm.png",Tribuna FM (Petrópolis)
+#EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tribuna-fm.png",Tribuna FM (Petrópolis)
 https://servidor35-2.brlogic.com:7032/live
-#EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-melodia.png",Rádio Melodia
+#EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-melodia.png",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
-#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/radio-novo-tempo.png",Rádio Novo Tempo
+#EXTINF:-1 radio="true" tvg-name="Rádio Novo Tempo" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-novo-tempo.png",Rádio Novo Tempo
 https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8
