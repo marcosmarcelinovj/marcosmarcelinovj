@@ -33,111 +33,45 @@ https://vinnyoliveira.github.io/epg-br/epg-lite.xml
 
 ## 📺 Grade de canais
 
-A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada conforme a lista muda.
+A numeração abaixo é a ordem atual da lista (100 itens; Com EPG: 1–74 · Sem EPG: 75–91 · Rádios: 92–100) e é atualizada conforme a lista muda.
 
 <!-- TABELA-CANAIS:INICIO -->
-| Nº | Canal | Bloco |
-|---:|---|---|
-| 1 | TV Novo Tempo | Com EPG |
-| 2 | TV Cultura | Com EPG |
-| 3 | SBT Rio | Com EPG |
-| 4 | Record SP | Com EPG |
-| 5 | RedeTV! | Com EPG |
-| 6 | TV Gazeta (SP) | Com EPG |
-| 7 | CNT | Com EPG |
-| 8 | Rede Brasil | Com EPG |
-| 9 | Rede Família | Com EPG |
-| 10 | TV Brasil | Com EPG |
-| 11 | TV A Crítica | Com EPG |
-| 12 | RBATV (PA) | Com EPG |
-| 13 | TV Paraná Turismo | Com EPG |
-| 14 | Amazon Sat | Com EPG |
-| 15 | Rede Minas | Com EPG |
-| 16 | TVE RS | Com EPG |
-| 17 | ISTV | Com EPG |
-| 18 | Fonte TV (GO) | Com EPG |
-| 19 | SIC TV (RO) | Com EPG |
-| 20 | TV Clube (PE) | Com EPG |
-| 21 | TV Vila Real | Com EPG |
-| 22 | Jovem Pan News | Com EPG |
-| 23 | SBT News | Com EPG |
-| 24 | Record News | Com EPG |
-| 25 | Times Brasil / CNBC | Com EPG |
-| 26 | VEJA+ TV | Com EPG |
-| 27 | X Sports | Com EPG |
-| 28 | NSports | Com EPG |
-| 29 | FIFA+ Português | Com EPG |
-| 30 | Fuel TV Brasil | Com EPG |
-| 31 | Acelerados | Com EPG |
-| 32 | Desimpedidos | Com EPG |
-| 33 | WooHoo | Com EPG |
-| 34 | Fish TV | Com EPG |
-| 35 | PlayTV | Com EPG |
-| 36 | Trace Brasil | Com EPG |
-| 37 | Canal Rural | Com EPG |
-| 38 | Terra Viva | Com EPG |
-| 39 | AgroMais | Com EPG |
-| 40 | Canal do Boi | Com EPG |
-| 41 | Canal Futura | Com EPG |
-| 42 | TV Rá-Tim-Bum | Com EPG |
-| 43 | Turma da Mônica | Com EPG |
-| 44 | Canal Educação | Com EPG |
-| 45 | Cultura Fast | Com EPG |
-| 46 | SESC TV | Com EPG |
-| 47 | TV Comunitária | Com EPG |
-| 48 | TV Câmara | Com EPG |
-| 49 | TV Senado | Com EPG |
-| 50 | TV Justiça | Com EPG |
-| 51 | Canal Gov | Com EPG |
-| 52 | Runtime | Com EPG |
-| 53 | Runtime Ação | Com EPG |
-| 54 | Runtime Comédia | Com EPG |
-| 55 | Runtime Crime | Com EPG |
-| 56 | Runtime Família | Com EPG |
-| 57 | Runtime Romance | Com EPG |
-| 58 | Runtime Cinespanto | Com EPG |
-| 59 | MyTime Movie Network | Com EPG |
-| 60 | Adrenalina Pura TV | Com EPG |
-| 61 | Filmelier TV | Com EPG |
-| 62 | RBTV | Com EPG |
-| 63 | MasterChef Brasil | Com EPG |
-| 64 | Shark Tank Brasil | Com EPG |
-| 65 | TV Aparecida | Com EPG |
-| 66 | TV Canção Nova | Com EPG |
-| 67 | Rede Vida | Com EPG |
-| 68 | TV Pai Eterno | Com EPG |
-| 69 | TV Evangelizar | Com EPG |
-| 70 | Rede Super | Com EPG |
-| 71 | RIT TV | Com EPG |
-| 72 | Rede Gospel | Com EPG |
-| 73 | Rede Século 21 | Com EPG |
-| 74 | BandNews FM | Com EPG |
-| 75 | Giro TV News | Sem EPG |
-| 76 | TV Correio da Manhã | Sem EPG |
-| 77 | TV Petrópolis | Sem EPG |
-| 78 | Rede UTV Brasil | Sem EPG |
-| 79 | Rede Meio Norte | Sem EPG |
-| 80 | Feliz TV | Sem EPG |
-| 81 | TV Horizonte | Sem EPG |
-| 82 | Aratu On | Sem EPG |
-| 83 | Rede NGT | Sem EPG |
-| 84 | RedeTV! Mais | Sem EPG |
-| 85 | Geekdot | Sem EPG |
-| 86 | TV Sonata | Sem EPG |
-| 87 | TV Latinasat | Sem EPG |
-| 88 | Agro Canal | Sem EPG |
-| 89 | TV Padre Cícero | Sem EPG |
-| 90 | TV Maanaim | Sem EPG |
-| 91 | IMPD TV | Sem EPG |
-| 92 | CBN | Rádios |
-| 93 | Rádio Globo | Rádios |
-| 94 | Rádio Manchete | Rádios |
-| 95 | Jovem Pan FM | Rádios |
-| 96 | 93 FM | Rádios |
-| 97 | JBFM | Rádios |
-| 98 | Tribuna FM (Petrópolis) | Rádios |
-| 99 | Rádio Melodia | Rádios |
-| 100 | Rádio Novo Tempo | Rádios |
+| Nº Canal | Nº Canal | Nº Canal |
+|---|---|---|
+| 1. TV Novo Tempo | 35. PlayTV | 69. TV Evangelizar |
+| 2. TV Cultura | 36. Trace Brasil | 70. Rede Super |
+| 3. SBT Rio | 37. Canal Rural | 71. RIT TV |
+| 4. Record SP | 38. Terra Viva | 72. Rede Gospel |
+| 5. RedeTV! | 39. AgroMais | 73. Rede Século 21 |
+| 6. TV Gazeta (SP) | 40. Canal do Boi | 74. BandNews FM |
+| 7. CNT | 41. Canal Futura | 75. Giro TV News |
+| 8. Rede Brasil | 42. TV Rá-Tim-Bum | 76. TV Correio da Manhã |
+| 9. Rede Família | 43. Turma da Mônica | 77. TV Petrópolis |
+| 10. TV Brasil | 44. Canal Educação | 78. Rede UTV Brasil |
+| 11. TV A Crítica | 45. Cultura Fast | 79. Rede Meio Norte |
+| 12. RBATV (PA) | 46. SESC TV | 80. Feliz TV |
+| 13. TV Paraná Turismo | 47. TV Comunitária | 81. TV Horizonte |
+| 14. Amazon Sat | 48. TV Câmara | 82. Aratu On |
+| 15. Rede Minas | 49. TV Senado | 83. Rede NGT |
+| 16. TVE RS | 50. TV Justiça | 84. RedeTV! Mais |
+| 17. ISTV | 51. Canal Gov | 85. Geekdot |
+| 18. Fonte TV (GO) | 52. Runtime | 86. TV Sonata |
+| 19. SIC TV (RO) | 53. Runtime Ação | 87. TV Latinasat |
+| 20. TV Clube (PE) | 54. Runtime Comédia | 88. Agro Canal |
+| 21. TV Vila Real | 55. Runtime Crime | 89. TV Padre Cícero |
+| 22. Jovem Pan News | 56. Runtime Família | 90. TV Maanaim |
+| 23. SBT News | 57. Runtime Romance | 91. IMPD TV |
+| 24. Record News | 58. Runtime Cinespanto | 92. CBN |
+| 25. Times Brasil / CNBC | 59. MyTime Movie Network | 93. Rádio Globo |
+| 26. VEJA+ TV | 60. Adrenalina Pura TV | 94. Rádio Manchete |
+| 27. X Sports | 61. Filmelier TV | 95. Jovem Pan FM |
+| 28. NSports | 62. RBTV | 96. 93 FM |
+| 29. FIFA+ Português | 63. MasterChef Brasil | 97. JBFM |
+| 30. Fuel TV Brasil | 64. Shark Tank Brasil | 98. Tribuna FM (Petrópolis) |
+| 31. Acelerados | 65. TV Aparecida | 99. Rádio Melodia |
+| 32. Desimpedidos | 66. TV Canção Nova | 100. Rádio Novo Tempo |
+| 33. WooHoo | 67. Rede Vida |  |
+| 34. Fish TV | 68. TV Pai Eterno |  |
 <!-- TABELA-CANAIS:FIM -->
 
 ## 🗂️ Estrutura do repositório
