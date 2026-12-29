@@ -46,4 +46,4 @@ Este é um projeto **pessoal e sem fins comerciais**. A lista reúne apenas sina
 
 ---
 
-Feito com carinho para assistir TV aberta de qualquer lugar. 📺
+Feito com carinho para assistir TV aberta de qualquer lugar. 📺 Marcos Vinícius de Jesus Marcelino (2026-atualmente)
