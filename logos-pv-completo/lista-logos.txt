@@ -1,0 +1,76 @@
+LOGOS DA PARABÓLICA VIRTUAL — pasta logos/ (fundo branco 480x270)
+Suba a pasta logos inteira no repositório. Depois os links da lista serão atualizados para .../main/logos/<arquivo>.
+
+=== NA PV ATUAL, SEM EPG (26) ===
+Giro TV News -> giro-tv-news.png
+TV Correio da Manhã -> tv-correio-da-manha.png
+TV Petrópolis -> tv-petropolis.png
+Rede UTV Brasil -> rede-utv-brasil.png
+Rede Meio Norte -> rede-meio-norte.png
+Feliz TV -> feliz-tv.png
+TV Horizonte -> tv-horizonte.png
+Aratu On -> aratu-on.png
+Rede NGT -> rede-ngt.png
+RedeTV! Mais -> redetv-mais.png
+Geekdot -> geekdot.png
+TV Sonata -> tv-sonata.png
+TV Latinasat -> tv-latinasat.png
+Agro Canal -> agro-canal.png
+TV Padre Cícero -> tv-padre-cicero.png
+TV Maanaim -> tv-maanaim.png
+IMPD TV -> impd-tv.png
+CBN -> cbn.png
+Rádio Globo -> radio-globo.png
+Rádio Manchete -> radio-manchete.png
+Jovem Pan FM -> jovem-pan-fm.png
+93 FM -> 93-fm.png
+JBFM -> jbfm.png
+Tribuna FM (Petrópolis) -> tribuna-fm.png
+Rádio Melodia -> radio-melodia.png
+Rádio Novo Tempo -> radio-novo-tempo.png
+
+=== RESERVA — TV (15) ===
++MaisUm -> mais-um.png
+TV Universal -> tv-universal.png
+L!ke -> like.png
+EUTV -> eutv.png
+Vivax TV -> vivax-tv.png
+Adesso TV -> adesso-tv.png
+Bem Mais TV -> bem-mais-tv.png
+Canal 38 -> canal-38.png
+Plena TV -> plena-tv.png
+Rede SPTV -> rede-sptv.png
+STZ TV -> stz-tv.png
+TV Aliança Catarinense -> tv-alianca-catarinense.png
+TV Caravelas -> tv-caravelas.png
+TVNBN -> tvnbn.png
+TVídeoNews -> tvideonews.png
+
+=== RESERVA — RÁDIOS (25) ===
+Alpha FM -> alpha-fm.png
+Band FM -> band-fm.png
+Classic Pan -> classic-pan.png
+Evangelizar FM -> evangelizar-fm.png
+Meio Norte FM -> meio-norte-fm.png
+Melphis FM -> melphis-fm.png
+Nativa FM -> nativa-fm.png
+NovaBrasil FM -> novabrasil-fm.png
+Rede Verdes Campos Sat -> rede-verdes-campos-sat.png
+Rede Vida FM -> rede-vida-fm.png
+Rádio Aparecida FM -> radio-aparecida-fm.png
+Rádio Bandeirantes FM -> radio-bandeirantes-fm.png
+Rádio Boa Nova -> radio-boa-nova.png
+Rádio Canção Nova -> radio-cancao-nova.png
+Rádio Gospel FM -> radio-gospel-fm.png
+Rádio ISFM -> radio-isfm.png
+Rádio Itatiaia -> radio-itatiaia.png
+Rádio Maanaim -> radio-maanaim.png
+Rádio Super BH -> radio-super-bh.png
+Rádio Verdes Mares (Verdinha 92.5 FM) -> radio-verdinha-92-5-fm.png
+Saudade FM -> saudade-fm.png
+Rádio MEC -> radio-mec.png
+Rádio Cultura FM -> radio-cultura-fm.png
+Rádio Câmara -> radio-camara.png
+Rádio Senado -> radio-senado.png
+
+Total: 66 logos.
