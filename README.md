@@ -33,45 +33,45 @@ https://vinnyoliveira.github.io/epg-br/epg-lite.xml
 
 ## 📺 Grade de canais
 
-A numeração abaixo é a ordem atual da lista (100 itens; Com EPG: 1–74 · Sem EPG: 75–91 · Rádios: 92–100) e é atualizada conforme a lista muda.
+A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada conforme a lista muda. O emoji ao lado de cada canal indica o bloco: 📺 Com EPG: 1–74 · 📡 Sem EPG: 75–91 · 📻 Rádios: 92–100.
 
 <!-- TABELA-CANAIS:INICIO -->
 | Nº Canal | Nº Canal | Nº Canal |
 |---|---|---|
-| 1. TV Novo Tempo | 35. PlayTV | 69. TV Evangelizar |
-| 2. TV Cultura | 36. Trace Brasil | 70. Rede Super |
-| 3. SBT Rio | 37. Canal Rural | 71. RIT TV |
-| 4. Record SP | 38. Terra Viva | 72. Rede Gospel |
-| 5. RedeTV! | 39. AgroMais | 73. Rede Século 21 |
-| 6. TV Gazeta (SP) | 40. Canal do Boi | 74. BandNews FM |
-| 7. CNT | 41. Canal Futura | 75. Giro TV News |
-| 8. Rede Brasil | 42. TV Rá-Tim-Bum | 76. TV Correio da Manhã |
-| 9. Rede Família | 43. Turma da Mônica | 77. TV Petrópolis |
-| 10. TV Brasil | 44. Canal Educação | 78. Rede UTV Brasil |
-| 11. TV A Crítica | 45. Cultura Fast | 79. Rede Meio Norte |
-| 12. RBATV (PA) | 46. SESC TV | 80. Feliz TV |
-| 13. TV Paraná Turismo | 47. TV Comunitária | 81. TV Horizonte |
-| 14. Amazon Sat | 48. TV Câmara | 82. Aratu On |
-| 15. Rede Minas | 49. TV Senado | 83. Rede NGT |
-| 16. TVE RS | 50. TV Justiça | 84. RedeTV! Mais |
-| 17. ISTV | 51. Canal Gov | 85. Geekdot |
-| 18. Fonte TV (GO) | 52. Runtime | 86. TV Sonata |
-| 19. SIC TV (RO) | 53. Runtime Ação | 87. TV Latinasat |
-| 20. TV Clube (PE) | 54. Runtime Comédia | 88. Agro Canal |
-| 21. TV Vila Real | 55. Runtime Crime | 89. TV Padre Cícero |
-| 22. Jovem Pan News | 56. Runtime Família | 90. TV Maanaim |
-| 23. SBT News | 57. Runtime Romance | 91. IMPD TV |
-| 24. Record News | 58. Runtime Cinespanto | 92. CBN |
-| 25. Times Brasil / CNBC | 59. MyTime Movie Network | 93. Rádio Globo |
-| 26. VEJA+ TV | 60. Adrenalina Pura TV | 94. Rádio Manchete |
-| 27. X Sports | 61. Filmelier TV | 95. Jovem Pan FM |
-| 28. NSports | 62. RBTV | 96. 93 FM |
-| 29. FIFA+ Português | 63. MasterChef Brasil | 97. JBFM |
-| 30. Fuel TV Brasil | 64. Shark Tank Brasil | 98. Tribuna FM (Petrópolis) |
-| 31. Acelerados | 65. TV Aparecida | 99. Rádio Melodia |
-| 32. Desimpedidos | 66. TV Canção Nova | 100. Rádio Novo Tempo |
-| 33. WooHoo | 67. Rede Vida |  |
-| 34. Fish TV | 68. TV Pai Eterno |  |
+| 1. TV Novo Tempo 📺 | 35. PlayTV 📺 | 69. TV Evangelizar 📺 |
+| 2. TV Cultura 📺 | 36. Trace Brasil 📺 | 70. Rede Super 📺 |
+| 3. SBT Rio 📺 | 37. Canal Rural 📺 | 71. RIT TV 📺 |
+| 4. Record SP 📺 | 38. Terra Viva 📺 | 72. Rede Gospel 📺 |
+| 5. RedeTV! 📺 | 39. AgroMais 📺 | 73. Rede Século 21 📺 |
+| 6. TV Gazeta (SP) 📺 | 40. Canal do Boi 📺 | 74. BandNews FM 📺 |
+| 7. CNT 📺 | 41. Canal Futura 📺 | 75. Giro TV News 📡 |
+| 8. Rede Brasil 📺 | 42. TV Rá-Tim-Bum 📺 | 76. TV Correio da Manhã 📡 |
+| 9. Rede Família 📺 | 43. Turma da Mônica 📺 | 77. TV Petrópolis 📡 |
+| 10. TV Brasil 📺 | 44. Canal Educação 📺 | 78. Rede UTV Brasil 📡 |
+| 11. TV A Crítica 📺 | 45. Cultura Fast 📺 | 79. Rede Meio Norte 📡 |
+| 12. RBATV (PA) 📺 | 46. SESC TV 📺 | 80. Feliz TV 📡 |
+| 13. TV Paraná Turismo 📺 | 47. TV Comunitária 📺 | 81. TV Horizonte 📡 |
+| 14. Amazon Sat 📺 | 48. TV Câmara 📺 | 82. Aratu On 📡 |
+| 15. Rede Minas 📺 | 49. TV Senado 📺 | 83. Rede NGT 📡 |
+| 16. TVE RS 📺 | 50. TV Justiça 📺 | 84. RedeTV! Mais 📡 |
+| 17. ISTV 📺 | 51. Canal Gov 📺 | 85. Geekdot 📡 |
+| 18. Fonte TV (GO) 📺 | 52. Runtime 📺 | 86. TV Sonata 📡 |
+| 19. SIC TV (RO) 📺 | 53. Runtime Ação 📺 | 87. TV Latinasat 📡 |
+| 20. TV Clube (PE) 📺 | 54. Runtime Comédia 📺 | 88. Agro Canal 📡 |
+| 21. TV Vila Real 📺 | 55. Runtime Crime 📺 | 89. TV Padre Cícero 📡 |
+| 22. Jovem Pan News 📺 | 56. Runtime Família 📺 | 90. TV Maanaim 📡 |
+| 23. SBT News 📺 | 57. Runtime Romance 📺 | 91. IMPD TV 📡 |
+| 24. Record News 📺 | 58. Runtime Cinespanto 📺 | 92. CBN 📻 |
+| 25. Times Brasil / CNBC 📺 | 59. MyTime Movie Network 📺 | 93. Rádio Globo 📻 |
+| 26. VEJA+ TV 📺 | 60. Adrenalina Pura TV 📺 | 94. Rádio Manchete 📻 |
+| 27. X Sports 📺 | 61. Filmelier TV 📺 | 95. Jovem Pan FM 📻 |
+| 28. NSports 📺 | 62. RBTV 📺 | 96. 93 FM 📻 |
+| 29. FIFA+ Português 📺 | 63. MasterChef Brasil 📺 | 97. JBFM 📻 |
+| 30. Fuel TV Brasil 📺 | 64. Shark Tank Brasil 📺 | 98. Tribuna FM (Petrópolis) 📻 |
+| 31. Acelerados 📺 | 65. TV Aparecida 📺 | 99. Rádio Melodia 📻 |
+| 32. Desimpedidos 📺 | 66. TV Canção Nova 📺 | 100. Rádio Novo Tempo 📻 |
+| 33. WooHoo 📺 | 67. Rede Vida 📺 |  |
+| 34. Fish TV 📺 | 68. TV Pai Eterno 📺 |  |
 <!-- TABELA-CANAIS:FIM -->
 
 ## 🗂️ Estrutura do repositório
