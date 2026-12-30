@@ -178,7 +178,7 @@ http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-name="TV Padre Cícero" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-padre-cicero.png",TV Padre Cícero
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Maanaim" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-maanaim.png",TV Maanaim
-https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 tvg-name="IMPD TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/impd-tv.png",IMPD TV
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 radio="true" tvg-name="CBN" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/cbn.png",CBN
