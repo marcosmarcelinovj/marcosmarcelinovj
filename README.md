@@ -79,8 +79,8 @@ A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada confo
 | 19. SIC TV (RO) 📺 | 53. Runtime Ação 📺 | 87. TV Latinasat 📡 |
 | 20. TV Clube (PE) 📺 | 54. Runtime Comédia 📺 | 88. Agro Canal 📡 |
 | 21. TV Vila Real 📺 | 55. Runtime Crime 📺 | 89. TV Padre Cícero 📡 |
-| 22. Jovem Pan News 📺 | 56. Runtime Família 📺 | 90. TV Maanaim 📡 |
-| 23. SBT News 📺 | 57. Runtime Romance 📺 | 91. IMPD TV 📡 |
+| 22. Jovem Pan News 📺 | 56. Runtime Família 📺 | 90. Vivax TV 📡 |
+| 23. SBT News 📺 | 57. Runtime Romance 📺 | 91. Bem Mais TV 📡 |
 | 24. Record News 📺 | 58. Runtime Cinespanto 📺 | 92. CBN 📻 |
 | 25. Times Brasil / CNBC 📺 | 59. MyTime Movie Network 📺 | 93. Rádio Globo 📻 |
 | 26. VEJA+ TV 📺 | 60. Adrenalina Pura TV 📺 | 94. Rádio Manchete 📻 |
