@@ -30,7 +30,8 @@ Passo a passo rápido no M3U IPTV:
 1. Instale o **M3U IPTV** pela loja do seu aparelho (veja a tabela acima).
 2. Abra o aplicativo e procure a opção de adicionar uma **nova playlist por URL** (lista M3U/M3U8).
 3. Cole o link **https://abre.ai/parabolicavirtual** e confirme.
-4. Pronto! Os canais carregam automaticamente. Se o aplicativo tiver cache, recarregue a lista de tempos em tempos para pegar as atualizações.
+4. Marque a opção **"Baixar lista de reprodução a cada inicialização"** — assim a lista se atualiza sozinha toda vez que você abrir o aplicativo, sempre com os canais mais recentes.
+5. Pronto! Os canais carregam automaticamente.
 
 > A lista também funciona em outros players IPTV/M3U, mas o M3U IPTV é a recomendação principal.
 
