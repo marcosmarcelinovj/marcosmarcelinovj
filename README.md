@@ -16,14 +16,14 @@ A recomendação direta para usar esta lista é o aplicativo **M3U IPTV**. É o 
 
 | Plataforma | Requisito | Onde baixar |
 |---|---|---|
-| Android Mobile/TV | 2020+ · Android 7.0+ | Play Store |
+| Android Mobile/TV | 2020+ · Android 7.0+ | [Play Store](https://play.google.com/store/apps/details?id=de.herber_edevelopment.m3uiptv) |
 | Outros aparelhos Android | 2020+ · Android 7.0+ | [Download do APK](https://cdn.m3u-ip.tv/latest-android.apk) |
 | Samsung TV | 2021+ · Tizen 5.5+ | App Store |
-| Windows | Windows 10 / 11 | App Store |
+| Windows | Windows 10 / 11 | [App Store](https://www.microsoft.com/store/productId/9MT1D281RDB4?ocid=pdpshare) |
 | Navegadores | 2020+ | [Web App](https://m3u-ip.tv/browser/) + [extensão (Chrome)](https://chromewebstore.google.com/detail/m3u-iptv/phlijnghlojafmnhnblaggdmeojcdgdb) |
-| LG TV | 2020+ · webOS 5.0+ | App Store |
+| LG TV | 2020+ · webOS 5.0+ | [App Store](https://gb.lgappstv.com/main/tvapp/detail?appId=1167871) |
 | Titan OS | 2024+ | App Store |
-| iOS / macOS | — | Apple Store |
+| iOS / macOS | — | [Apple Store](https://apps.apple.com/app/m3u-iptv/id6781832877) |
 
 Passo a passo rápido no M3U IPTV:
 
