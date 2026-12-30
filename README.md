@@ -8,16 +8,22 @@ Copie o link abaixo e cole no seu player IPTV ou M3U como **playlist/URL de list
 
 ### 👉 https://abre.ai/parabolicavirtual
 
-Passo a passo rápido:
+### 📱 Aplicativo recomendado: M3U IPTV
 
-1. Abra seu player IPTV/M3U (TV Box, Smart TV, celular ou computador).
-2. Procure a opção de adicionar uma **nova playlist por URL** (pode se chamar "Adicionar lista", "M3U URL" ou similar).
+A recomendação direta para usar esta lista é o aplicativo **M3U IPTV** (da Herber Entertainment, disponível na Google Play). Ele é compatível com **Android** e **Android TV** — funciona em celulares e tablets Android, TV Boxes Android e Smart TVs com Android TV, com interface pensada para o controle remoto. É o aplicativo usado no dia a dia para assistir a esta lista.
+
+Passo a passo rápido no M3U IPTV:
+
+1. Instale o **M3U IPTV** pela Google Play no seu aparelho Android ou Android TV.
+2. Abra o aplicativo e procure a opção de adicionar uma **nova playlist por URL** (lista M3U/M3U8).
 3. Cole o link **https://abre.ai/parabolicavirtual** e confirme.
-4. Pronto! Os canais carregam automaticamente. Se o player tiver cache, recarregue a lista de tempos em tempos para pegar as atualizações.
+4. Pronto! Os canais carregam automaticamente. Se o aplicativo tiver cache, recarregue a lista de tempos em tempos para pegar as atualizações.
+
+> A lista também funciona em outros players IPTV/M3U, mas o M3U IPTV é a recomendação principal.
 
 ### 📺 Guia de programação (EPG)
 
-Para ver a programação dos canais no player, adicione também esta URL de EPG:
+Para ver a programação dos canais no M3U IPTV, adicione também esta URL de EPG nas configurações de guia/EPG do aplicativo:
 
 ```
 https://vinnyoliveira.github.io/epg-br/epg-lite.xml
