@@ -12,7 +12,7 @@ Copie o link abaixo e cole no seu player IPTV ou M3U como **playlist/URL de list
 
 A recomendação direta para usar esta lista é o aplicativo **M3U IPTV**. É o aplicativo usado no dia a dia para assistir a esta lista. Ele é **gratuito** e exibe apenas uma pequena propaganda ao iniciar.
 
-**Compatibilidade — funciona onde quer que você veja:**
+**Veja a seguir onde instalar:**
 
 | Plataforma | Requisito | Onde baixar |
 |---|---|---|
