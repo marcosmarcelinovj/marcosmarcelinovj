@@ -10,11 +10,24 @@ Copie o link abaixo e cole no seu player IPTV ou M3U como **playlist/URL de list
 
 ### 📱 Aplicativo recomendado: M3U IPTV
 
-A recomendação direta para usar esta lista é o aplicativo **M3U IPTV** (da Herber Entertainment, disponível na Google Play). Ele é compatível com **Android** e **Android TV** — funciona em celulares e tablets Android, TV Boxes Android e Smart TVs com Android TV, com interface pensada para o controle remoto. É o aplicativo usado no dia a dia para assistir a esta lista. Ele é **gratuito** e exibe apenas uma pequena propaganda ao iniciar.
+A recomendação direta para usar esta lista é o aplicativo **M3U IPTV**. É o aplicativo usado no dia a dia para assistir a esta lista. Ele é **gratuito** e exibe apenas uma pequena propaganda ao iniciar.
+
+**Compatibilidade — funciona onde quer que você veja:**
+
+| Plataforma | Requisito | Onde baixar |
+|---|---|---|
+| Android Mobile/TV | 2020+ · Android 7.0+ | Play Store |
+| Outros aparelhos Android | 2020+ · Android 7.0+ | Download do APK |
+| Samsung TV | 2021+ · Tizen 5.5+ | App Store |
+| Windows | Windows 10 / 11 | App Store |
+| Navegadores | 2020+ | Web App + extensão |
+| LG TV | 2020+ · webOS 5.0+ | App Store |
+| Titan OS | 2024+ | App Store |
+| iOS / macOS | — | Apple Store |
 
 Passo a passo rápido no M3U IPTV:
 
-1. Instale o **M3U IPTV** pela Google Play no seu aparelho Android ou Android TV.
+1. Instale o **M3U IPTV** pela loja do seu aparelho (veja a tabela acima).
 2. Abra o aplicativo e procure a opção de adicionar uma **nova playlist por URL** (lista M3U/M3U8).
 3. Cole o link **https://abre.ai/parabolicavirtual** e confirme.
 4. Pronto! Os canais carregam automaticamente. Se o aplicativo tiver cache, recarregue a lista de tempos em tempos para pegar as atualizações.
