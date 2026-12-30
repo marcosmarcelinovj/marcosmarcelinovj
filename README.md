@@ -10,7 +10,7 @@ Copie o link abaixo e cole no seu player IPTV ou M3U como **playlist/URL de list
 
 ### 📱 Aplicativo recomendado: M3U IPTV
 
-A recomendação direta para usar esta lista é o aplicativo **M3U IPTV** (da Herber Entertainment, disponível na Google Play). Ele é compatível com **Android** e **Android TV** — funciona em celulares e tablets Android, TV Boxes Android e Smart TVs com Android TV, com interface pensada para o controle remoto. É o aplicativo usado no dia a dia para assistir a esta lista.
+A recomendação direta para usar esta lista é o aplicativo **M3U IPTV** (da Herber Entertainment, disponível na Google Play). Ele é compatível com **Android** e **Android TV** — funciona em celulares e tablets Android, TV Boxes Android e Smart TVs com Android TV, com interface pensada para o controle remoto. É o aplicativo usado no dia a dia para assistir a esta lista. Ele é **gratuito** e exibe apenas uma pequena propaganda ao iniciar.
 
 Passo a passo rápido no M3U IPTV:
 
