@@ -33,8 +33,6 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV",Fonte TV (GO)
-https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube (PE)
@@ -187,8 +185,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac
 #EXTINF:-1 radio="true" tvg-name="Rádio Manchete" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-manchete.png",Rádio Manchete
 https://8410.brasilstream.com.br/stream?origem=site
-#EXTINF:-1 radio="true" tvg-name="Jovem Pan FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/jovem-pan-fm.png",Jovem Pan FM
-https://stream.zeno.fm/c45wbq2us3buv
+#EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-itatiaia.png",Rádio Itatiaia
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/alpha-fm.png",Alpha FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
 #EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/93-fm.png",93 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
 #EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/jbfm.png",JBFM
