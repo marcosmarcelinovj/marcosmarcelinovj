@@ -84,11 +84,11 @@ A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada confo
 | 24. Times Brasil / CNBC 📺 | 58. MyTime Movie Network 📺 | 92. Rádio Globo 📻 |
 | 25. VEJA+ TV 📺 | 59. Adrenalina Pura TV 📺 | 93. Rádio Manchete 📻 |
 | 26. X Sports 📺 | 60. Filmelier TV 📺 | 94. Rádio Itatiaia 📻 |
-| 27. NSports 📺 | 61. RBTV 📺 | 95. Alpha FM 📻 |
-| 28. FIFA+ Português 📺 | 62. MasterChef Brasil 📺 | 96. 93 FM 📻 |
-| 29. Fuel TV Brasil 📺 | 63. Shark Tank Brasil 📺 | 97. JBFM 📻 |
-| 30. Acelerados 📺 | 64. TV Aparecida 📺 | 98. Tribuna FM 📻 |
-| 31. Desimpedidos 📺 | 65. TV Canção Nova 📺 | 99. Rádio Melodia 📻 |
+| 27. NSports 📺 | 61. RBTV 📺 | 95. Tribuna FM 📻 |
+| 28. FIFA+ Português 📺 | 62. MasterChef Brasil 📺 | 96. JBFM 📻 |
+| 29. Fuel TV Brasil 📺 | 63. Shark Tank Brasil 📺 | 97. Rádio Melodia 📻 |
+| 30. Acelerados 📺 | 64. TV Aparecida 📺 | 98. 93 FM 📻 |
+| 31. Desimpedidos 📺 | 65. TV Canção Nova 📺 | 99. Alpha FM 📻 |
 | 32. WooHoo 📺 | 66. Rede Vida 📺 | 100. Rádio Novo Tempo 📻 |
 | 33. Fish TV 📺 | 67. TV Pai Eterno 📺 |  |
 | 34. PlayTV 📺 | 68. TV Evangelizar 📺 |  |
