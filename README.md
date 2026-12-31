@@ -85,10 +85,10 @@ A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada confo
 | 25. VEJA+ TV 📺 | 59. Adrenalina Pura TV 📺 | 93. Rádio Manchete 📻 |
 | 26. X Sports 📺 | 60. Filmelier TV 📺 | 94. Rádio Itatiaia 📻 |
 | 27. NSports 📺 | 61. RBTV 📺 | 95. Tribuna FM 📻 |
-| 28. FIFA+ Português 📺 | 62. MasterChef Brasil 📺 | 96. JBFM 📻 |
+| 28. FIFA+ Português 📺 | 62. MasterChef Brasil 📺 | 96. Alpha FM 📻 |
 | 29. Fuel TV Brasil 📺 | 63. Shark Tank Brasil 📺 | 97. Rádio Melodia 📻 |
 | 30. Acelerados 📺 | 64. TV Aparecida 📺 | 98. 93 FM 📻 |
-| 31. Desimpedidos 📺 | 65. TV Canção Nova 📺 | 99. Alpha FM 📻 |
+| 31. Desimpedidos 📺 | 65. TV Canção Nova 📺 | 99. JBFM 📻 |
 | 32. WooHoo 📺 | 66. Rede Vida 📺 | 100. Rádio Novo Tempo 📻 |
 | 33. Fish TV 📺 | 67. TV Pai Eterno 📺 |  |
 | 34. PlayTV 📺 | 68. TV Evangelizar 📺 |  |
