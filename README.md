@@ -63,20 +63,20 @@ A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada confo
 | 3. SBT 📺 | 37. Terra Viva 📺 | 71. Rede Gospel 📺 |
 | 4. Record 📺 | 38. AgroMais 📺 | 72. Rede Século 21 📺 |
 | 5. RedeTV! 📺 | 39. Canal do Boi 📺 | 73. BandNews FM 📺 |
-| 6. TV Gazeta (SP) 📺 | 40. Canal Futura 📺 | 74. Giro TV News 📡 |
+| 6. TV Gazeta 📺 | 40. Canal Futura 📺 | 74. Giro TV News 📡 |
 | 7. CNT 📺 | 41. TV Rá-Tim-Bum 📺 | 75. TV Correio da Manhã 📡 |
 | 8. Rede Brasil 📺 | 42. Turma da Mônica 📺 | 76. TV Petrópolis 📡 |
 | 9. Rede Família 📺 | 43. Canal Educação 📺 | 77. Rede UTV Brasil 📡 |
 | 10. TV Brasil 📺 | 44. Cultura Fast 📺 | 78. Rede Meio Norte 📡 |
 | 11. TV A Crítica 📺 | 45. SESC TV 📺 | 79. Feliz TV 📡 |
-| 12. RBATV (PA) 📺 | 46. TV Comunitária 📺 | 80. TV Horizonte 📡 |
+| 12. RBATV 📺 | 46. TV Comunitária 📺 | 80. TV Horizonte 📡 |
 | 13. TV Paraná Turismo 📺 | 47. TV Câmara 📺 | 81. Aratu On 📡 |
 | 14. Amazon Sat 📺 | 48. TV Senado 📺 | 82. Rede NGT 📡 |
 | 15. Rede Minas 📺 | 49. TV Justiça 📺 | 83. RedeTV! Mais 📡 |
 | 16. TVE RS 📺 | 50. Canal Gov 📺 | 84. Geekdot 📡 |
 | 17. ISTV 📺 | 51. Runtime 📺 | 85. TV Sonata 📡 |
-| 18. SIC TV (RO) 📺 | 52. Runtime Ação 📺 | 86. TV Latinasat 📡 |
-| 19. TV Clube (PE) 📺 | 53. Runtime Comédia 📺 | 87. Agro Canal 📡 |
+| 18. SIC TV 📺 | 52. Runtime Ação 📺 | 86. TV Latinasat 📡 |
+| 19. TV Clube 📺 | 53. Runtime Comédia 📺 | 87. Agro Canal 📡 |
 | 20. TV Vila Real 📺 | 54. Runtime Crime 📺 | 88. TV Padre Cícero 📡 |
 | 21. Jovem Pan News 📺 | 55. Runtime Família 📺 | 89. Vivax TV 📡 |
 | 22. SBT News 📺 | 56. Runtime Romance 📺 | 90. Bem Mais TV 📡 |

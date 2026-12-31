@@ -9,7 +9,7 @@ https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta (SP)
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
 #EXTINF:-1 tvg-id="Cnt.br" tvg-name="CNT",CNT
 http://186.219.52.187:80/cnt/index.m3u8
@@ -21,7 +21,7 @@ http://186.219.52.187/rede_familia/index.m3u8
 http://186.219.52.187/tv_brasil/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV (PA)
+#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
@@ -33,9 +33,9 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV (RO)
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube (PE)
+#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordtvVilaReal.br" tvg-name="TV Vila Real",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
