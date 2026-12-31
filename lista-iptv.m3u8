@@ -3,9 +3,9 @@
 http://186.219.52.187:80/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura",TV Cultura
 http://186.219.52.187/cultura/index.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Rio",SBT Rio
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT",SBT
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
-#EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP",Record SP
+#EXTINF:-1 tvg-id="Record.br" tvg-name="Record",Record
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8

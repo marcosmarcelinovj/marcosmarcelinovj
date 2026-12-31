@@ -60,8 +60,8 @@ A numeração abaixo é a ordem atual da lista (100 itens) e é atualizada confo
 |---|---|---|
 | 1. TV Novo Tempo 📺 | 35. Trace Brasil 📺 | 69. Rede Super 📺 |
 | 2. TV Cultura 📺 | 36. Canal Rural 📺 | 70. RIT TV 📺 |
-| 3. SBT Rio 📺 | 37. Terra Viva 📺 | 71. Rede Gospel 📺 |
-| 4. Record SP 📺 | 38. AgroMais 📺 | 72. Rede Século 21 📺 |
+| 3. SBT 📺 | 37. Terra Viva 📺 | 71. Rede Gospel 📺 |
+| 4. Record 📺 | 38. AgroMais 📺 | 72. Rede Século 21 📺 |
 | 5. RedeTV! 📺 | 39. Canal do Boi 📺 | 73. BandNews FM 📺 |
 | 6. TV Gazeta (SP) 📺 | 40. Canal Futura 📺 | 74. Giro TV News 📡 |
 | 7. CNT 📺 | 41. TV Rá-Tim-Bum 📺 | 75. TV Correio da Manhã 📡 |
