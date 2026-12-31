@@ -193,7 +193,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
 #EXTINF:-1 radio="true" tvg-name="JBFM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/jbfm.png",JBFM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
-#EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tribuna-fm.png",Tribuna FM (Petrópolis)
+#EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tribuna-fm.png",Tribuna FM
 https://servidor35-2.brlogic.com:7032/live
 #EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-melodia.png",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
