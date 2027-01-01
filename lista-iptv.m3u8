@@ -32,7 +32,7 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
-https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/manutencao.mp4
 #EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube
