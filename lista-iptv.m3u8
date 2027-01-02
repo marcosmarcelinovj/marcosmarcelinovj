@@ -153,12 +153,6 @@ https://video01.logicahost.com.br/tvc16/tvc16/playlist.m3u8
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede UTV Brasil" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-utv-brasil.png",Rede UTV Brasil
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Rede Meio Norte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-meio-norte.png",Rede Meio Norte
-https://maystreaming.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 tvg-name="Feliz TV" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/feliz-tv.png",Feliz TV
-https://video01.logicahost.com.br/tvfeliz/tvfeliz/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Horizonte" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-horizonte.png",TV Horizonte
-https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 #EXTINF:-1 tvg-name="Aratu On" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/aratu-on.png",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede NGT" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/rede-ngt.png",Rede NGT
@@ -187,10 +181,16 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJ
 https://8410.brasilstream.com.br/stream?origem=site
 #EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-itatiaia.png",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-cultura-fm.png",Rádio Cultura FM
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
+#EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-mec.png",Rádio MEC
+https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
 #EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tribuna-fm.png",Tribuna FM
 https://servidor35-2.brlogic.com:7032/live
 #EXTINF:-1 radio="true" tvg-name="Alpha FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/alpha-fm.png",Alpha FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
+#EXTINF:-1 radio="true" tvg-name="Rádio Gospel FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-gospel-fm.png",Rádio Gospel FM
+https://stream3.svrdedicado.org/8070/stream
 #EXTINF:-1 radio="true" tvg-name="Rádio Melodia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-melodia.png",Rádio Melodia
 https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
 #EXTINF:-1 radio="true" tvg-name="93 FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/93-fm.png",93 FM
