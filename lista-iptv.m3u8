@@ -145,6 +145,8 @@ https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-id="BandnewsFm.br" tvg-name="BandNews FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/BandnewsFm.br.webp",BandNews FM
 https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Cultura FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-cultura-fm.png",Rádio Cultura FM
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
 #EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/giro-tv-news.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Correio da Manhã" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tv-correio-da-manha.png",TV Correio da Manhã
@@ -181,8 +183,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJ
 https://8410.brasilstream.com.br/stream?origem=site
 #EXTINF:-1 radio="true" tvg-name="Rádio Itatiaia" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-itatiaia.png",Rádio Itatiaia
 https://8903.brasilstream.com.br/stream
-#EXTINF:-1 radio="true" tvg-name="Rádio Cultura FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-cultura-fm.png",Rádio Cultura FM
-https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
 #EXTINF:-1 radio="true" tvg-name="Rádio MEC" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/radio-mec.png",Rádio MEC
 https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
 #EXTINF:-1 radio="true" tvg-name="Tribuna FM" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/tribuna-fm.png",Tribuna FM
