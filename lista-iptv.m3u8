@@ -1,149 +1,149 @@
 #EXTM3U url-tvg="https://vinnyoliveira.github.io/epg-br/epg-lite.xml" x-tvg-url="https://vinnyoliveira.github.io/epg-br/epg-lite.xml"
-#EXTINF:-1 tvg-id="NovoTempo.br" tvg-name="TV Novo Tempo",TV Novo Tempo
+#EXTINF:-1 tvg-id="NovoTempo.br" tvg-name="TV Novo Tempo" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NovoTempo.br.webp",TV Novo Tempo
 http://186.219.52.187:80/novo_tempo/index.m3u8
-#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura",TV Cultura
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVCultura.br.webp",TV Cultura
 http://186.219.52.187/cultura/index.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT",SBT
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNacional.br.webp",SBT
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
-#EXTINF:-1 tvg-id="Record.br" tvg-name="Record",Record
+#EXTINF:-1 tvg-id="Record.br" tvg-name="Record" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Record.br.webp",Record
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!",RedeTV!
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeTV.br.webp",RedeTV!
 http://186.219.52.187:80/rede_tv/index.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta",TV Gazeta
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVGazeta.br.webp",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 tvg-id="Cnt.br" tvg-name="CNT",CNT
+#EXTINF:-1 tvg-id="Cnt.br" tvg-name="CNT" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Cnt.br.webp",CNT
 http://186.219.52.187:80/cnt/index.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil",Rede Brasil
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeBrasil.br.webp",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família",Rede Família
+#EXTINF:-1 tvg-id="RedeFamilia.br" tvg-name="Rede Família" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeFamilia.br.webp",Rede Família
 http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil",TV Brasil
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVBrasil.br.webp",TV Brasil
 http://186.219.52.187/tv_brasil/index.m3u8
-#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica",TV A Crítica
+#EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVACritica.br.webp",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV",RBATV
+#EXTINF:-1 tvg-id="RBATV.br" tvg-name="RBATV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RBATV.br.webp",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo",TV Paraná Turismo
+#EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-name="TV Paraná Turismo" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVParanaTurismo.br.webp",TV Paraná Turismo
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat",Amazon Sat
+#EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AmazonSat.br.webp",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas",Rede Minas
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="Rede Minas" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeMinas.br.webp",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS",TVE RS
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVERS.br.webp",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV",ISTV
+#EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/ISTV.br.webp",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV",SIC TV
+#EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SICTV.br.webp",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube",TV Clube
+#EXTINF:-1 tvg-id="TVClube.br" tvg-name="TV Clube" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVClube.br.webp",TV Clube
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordtvVilaReal.br" tvg-name="TV Vila Real",TV Vila Real
+#EXTINF:-1 tvg-id="RecordtvVilaReal.br" tvg-name="TV Vila Real" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordtvVilaReal.br.webp",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
-#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News",Jovem Pan News
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/JovemPanNews.br.webp",Jovem Pan News
 http://186.219.52.187:80/jp_news/index.m3u8
-#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News",SBT News
+#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SBTNews.br.webp",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News",Record News
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RecordNews.br.webp",Record News
 http://186.219.52.187/record_news/index.m3u8
-#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil",Times Brasil / CNBC
+#EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TimesBrasil.br.webp",Times Brasil / CNBC
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV",VEJA+ TV
+#EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/VEJAPlusTV.br.webp",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports",X Sports
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Xsports.br.webp",X Sports
 http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-id="NSports.br" tvg-name="NSports",NSports
+#EXTINF:-1 tvg-id="NSports.br" tvg-name="NSports" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/NSports.br.webp",NSports
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69314e9765c685c4ba031426
-#EXTINF:-1 tvg-id="FifaPlus.br" tvg-name="Fifa+",FIFA+ Português
+#EXTINF:-1 tvg-id="FifaPlus.br" tvg-name="Fifa+" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/FifaPlus.br.webp",FIFA+ Português
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="FuelTv.br" tvg-name="Fuel TV",Fuel TV Brasil
+#EXTINF:-1 tvg-id="FuelTv.br" tvg-name="Fuel TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/FuelTv.br.webp",Fuel TV Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvbrpt-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="Acelerados.br" tvg-name="Acelerados",Acelerados
+#EXTINF:-1 tvg-id="Acelerados.br" tvg-name="Acelerados" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Acelerados.br.webp",Acelerados
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68aaf0b15782a2a2110c32a4
-#EXTINF:-1 tvg-id="Desimpedidos.br" tvg-name="Desimpedidos",Desimpedidos
+#EXTINF:-1 tvg-id="Desimpedidos.br" tvg-name="Desimpedidos" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Desimpedidos.br.webp",Desimpedidos
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68aaf340cb9c5f033202b3a8
-#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo",WooHoo
+#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/WooHoo.br.webp",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8
-#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV",Fish TV
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/FishTV.br.webp",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
-#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV",PlayTV
+#EXTINF:-1 tvg-id="PlayTV.br" tvg-name="PlayTV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/PlayTV.br.webp",PlayTV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
-#EXTINF:-1 tvg-id="RacerBrasil.br" tvg-name="Trace Brasil",Trace Brasil
+#EXTINF:-1 tvg-id="RacerBrasil.br" tvg-name="Trace Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RacerBrasil.br.webp",Trace Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural",Canal Rural
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalRural.br.webp",Canal Rural
 http://186.219.52.187:80/canal_rural/index.m3u8
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva",Terra Viva
+#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TerraViva.br.webp",Terra Viva
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais",AgroMais
+#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AgroMais.br.webp",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi",Canal do Boi
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanaldoBoi.br.webp",Canal do Boi
 http://186.219.52.187/canal_do_boi/index.m3u8
-#EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura",Canal Futura
+#EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Futura.br.webp",Canal Futura
 http://186.219.52.187/futura/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum",TV Rá-Tim-Bum
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVRaTimBum.br.webp",TV Rá-Tim-Bum
 http://186.219.52.187/ratimbum/index.m3u8
-#EXTINF:-1 tvg-id="TurmaDaMonica.br" tvg-name="Turma da Mônica",Turma da Mônica
+#EXTINF:-1 tvg-id="TurmaDaMonica.br" tvg-name="Turma da Mônica" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TurmaDaMonica.br.webp",Turma da Mônica
 https://amg00740-sofa-amg00740c9-lg-br-7304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação",Canal Educação
+#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educação" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalEducacao.br.webp",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast",Cultura Fast
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CulturaFast.br.webp",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
-#EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV",SESC TV
+#EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SESCTV.br.webp",SESC TV
 http://186.219.52.187/sesc_tv/index.m3u8
-#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária",TV Comunitária
+#EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitária" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVComunitaria.br.webp",TV Comunitária
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara",TV Câmara
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVCamara.br.webp",TV Câmara
 http://186.219.52.187/tv_camara/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado",TV Senado
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVSenado.br.webp",TV Senado
 http://186.219.52.187:80/tv_senado/index.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça",TV Justiça
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVJustica.br.webp",TV Justiça
 http://186.219.52.187/tv_justica/index.m3u8
-#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov",Canal Gov
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/CanalGov.br.webp",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="Runtime.br" tvg-name="Runtime",Runtime
+#EXTINF:-1 tvg-id="Runtime.br" tvg-name="Runtime" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Runtime.br.webp",Runtime
 https://run-rt-br.otteravision.com/run/rt_br/rt_br.m3u8
-#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="Runtime Ação",Runtime Ação
+#EXTINF:-1 tvg-id="RuntimeAcao.br" tvg-name="Runtime Ação" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeAcao.br.webp",Runtime Ação
 https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra.m3u8
-#EXTINF:-1 tvg-id="RuntimeComedia.br" tvg-name="Runtime Comédia",Runtime Comédia
+#EXTINF:-1 tvg-id="RuntimeComedia.br" tvg-name="Runtime Comédia" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeComedia.br.webp",Runtime Comédia
 https://run-rc-br.otteravision.com/run/rc_br/rc_br.m3u8
-#EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="Runtime Crime",Runtime Crime
+#EXTINF:-1 tvg-id="RuntimeCrime.br" tvg-name="Runtime Crime" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeCrime.br.webp",Runtime Crime
 https://run-cr-br.otteravision.com/run/cr_br/cr_br.m3u8
-#EXTINF:-1 tvg-id="RuntimeFamilia.br" tvg-name="Runtime Família",Runtime Família
+#EXTINF:-1 tvg-id="RuntimeFamilia.br" tvg-name="Runtime Família" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeFamilia.br.webp",Runtime Família
 https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
-#EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="Runtime Romance",Runtime Romance
+#EXTINF:-1 tvg-id="RuntimeRomance.br" tvg-name="Runtime Romance" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeRomance.br.webp",Runtime Romance
 https://run-ro-br.otteravision.com/run/ro_br/ro_br.m3u8
-#EXTINF:-1 tvg-id="RuntimeCinespanto.br" tvg-name="Runtime Cinespanto",Runtime Cinespanto
+#EXTINF:-1 tvg-id="RuntimeCinespanto.br" tvg-name="Runtime Cinespanto" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RuntimeCinespanto.br.webp",Runtime Cinespanto
 https://run-th-br.otteravision.com/run/th_br/th_br.m3u8
-#EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network",MyTime Movie Network
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/MyTimeMovieNetwork.br.webp",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AdrenalinaPuraTv.br" tvg-name="Adrenalina Pura TV",Adrenalina Pura TV
+#EXTINF:-1 tvg-id="AdrenalinaPuraTv.br" tvg-name="Adrenalina Pura TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/AdrenalinaPuraTv.br.webp",Adrenalina Pura TV
 https://amg00740-sofa-amg00740c7-lg-br-7305.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FilmelierTv.br" tvg-name="Filmelier TV",Filmelier TV
+#EXTINF:-1 tvg-id="FilmelierTv.br" tvg-name="Filmelier TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/FilmelierTv.br.webp",Filmelier TV
 https://amg00740-sofa-amg00740c8-lg-br-7321.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RBTV.br" tvg-name="RBTV",RBTV
+#EXTINF:-1 tvg-id="RBTV.br" tvg-name="RBTV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RBTV.br.webp",RBTV
 https://redebrasileira.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Masterchef.br" tvg-name="MasterChef Brasil",MasterChef Brasil
+#EXTINF:-1 tvg-id="Masterchef.br" tvg-name="MasterChef Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/Masterchef.br.webp",MasterChef Brasil
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyOneSharkTankBrasil.br" tvg-name="Sony One Shark Tank Brasil",Shark Tank Brasil
+#EXTINF:-1 tvg-id="SonyOneSharkTankBrasil.br" tvg-name="Sony One Shark Tank Brasil" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/SonyOneSharkTankBrasil.br.webp",Shark Tank Brasil
 https://spt-sonyonesharktankbrasil-1-br.lg.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida",TV Aparecida
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVAparecida.br.webp",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova",TV Canção Nova
+#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Canção Nova" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVCancaoNova.br.webp",TV Canção Nova
 http://186.219.52.187/cancao_nova/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida",Rede Vida
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeVida.br.webp",Rede Vida
 http://186.219.52.187:80/rede_vida/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno",TV Pai Eterno
+#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVPaiEterno.br.webp",TV Pai Eterno
 http://186.219.52.187:80/pai_eterno/index.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar",TV Evangelizar
+#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/TVEvangelizar.br.webp",TV Evangelizar
 http://186.219.52.187:80/tv_evangelizar/index.m3u8
-#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super",Rede Super
+#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeSuper.br.webp",Rede Super
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV",RIT TV
+#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RITTV.br.webp",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel",Rede Gospel
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeGospel.br.webp",Rede Gospel
 https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21",Rede Século 21
+#EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Século 21" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/RedeSeculo21.br.webp",Rede Século 21
 http://186.219.52.187/seculo21/index.m3u8
-#EXTINF:-1 tvg-id="BandnewsFm.br" tvg-name="BandNews FM",BandNews FM
+#EXTINF:-1 tvg-id="BandnewsFm.br" tvg-name="BandNews FM" tvg-logo="https://vinnyoliveira.github.io/epg-br-logos/logos/BandnewsFm.br.webp",BandNews FM
 https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/playlist.m3u8
 #EXTINF:-1 tvg-name="Giro TV News" tvg-logo="https://raw.githubusercontent.com/marcosmarcelinovj/marcosmarcelinovj/refs/heads/main/logos/giro-tv-news.png",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
